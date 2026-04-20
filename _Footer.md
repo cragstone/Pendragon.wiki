@@ -1,0 +1,1 @@
+Return to [homepage](https://github.com/cragstone/Pendragon/wiki)
