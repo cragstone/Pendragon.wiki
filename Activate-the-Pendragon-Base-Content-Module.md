@@ -1,4 +1,4 @@
-This assumes you have installed the [Pendragon Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-Base-Content-Module), created a world and logged in to the world.
+This assumes you have installed the [Pendragon Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-6th-Edition-Base-Content-Module), created a world and logged in to the world.
 
 Go to the Game Settings Menu
 Select Manage Modules
