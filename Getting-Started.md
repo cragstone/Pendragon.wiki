@@ -3,6 +3,6 @@ This system is a framework which will let you run Pendragon 6th Edition on Found
 This page is essentially a check list of what to do to get your game set up.
 
 * Get your Pendragon 6th Edition Core Rulebook and the Gamemaster's Handbook. [Chaosium Link](https://www.chaosium.com/pendragon-rpg/)
-* Ensure you have installed the [Pendragon Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-Base-Content-Module)
+* Ensure you have installed the [Pendragon Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-6th-Edition-Base-Content-Module)
 * Create a World in Foundry VTT and open it.
 * [Activate the Pendragon Base Content Module](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
