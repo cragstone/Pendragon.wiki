@@ -2,3 +2,4 @@
 * [Base Content Module Activation](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
 * [Getting Started](https://github.com/cragstone/Pendragon/wiki/Getting-Started)
 * [Manor Improvements (Defenses)](https://github.com/cragstone/Pendragon/wiki/Manor-Improvements--(Defenses))
+* [Pendragon IDs](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs)
