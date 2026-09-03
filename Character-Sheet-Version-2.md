@@ -2,6 +2,8 @@ The new V2 Character Sheet was initially introduced in v14.13 of the Pendragon s
 
 It is a work-in-progress and so will develop over time (much like v1 did).  Initially there is some functionality in v1 that isn't available in v2 (e.g. character creation, winter phase, character development) and until v2 covers it all both options are available to you.  Once v2 covers everything v1 does then the intention is to remove v1.  There is also additional functionality in v2 that isn't available in v1 (e.g. the enhanced natural healing and combat options).  We may or may not retrofit the additional functionality to v1 (it's a matter of time, other proirities and importance).
 
+The new V2 sheet also works with Dark mode.
+
 To switch between the two versions you will seea small v1/v2 button at the top right of the character sheet - clicking this will toggle between the two sheets>
 
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/6cd6b117-48a0-4fbb-9b38-07aceb125a87" />
