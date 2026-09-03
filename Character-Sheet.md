@@ -11,6 +11,7 @@ To switch between the two versions you will seea small v1/v2 button at the top r
 We'll look at the new sheet sections in more detail:
 * [Header Section](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Header-Section)
 * [Combat Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Tab)
+  * [Wounds and healing](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Wounds-and-Healing)
 * Traits Tab
 * Passions Tab
 * Skills Tab
