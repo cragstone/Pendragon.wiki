@@ -2,7 +2,7 @@
 At the left hand side of the tab is a list of the character's Traits - you can click on the trait names to make the relevant dice Rolls.  You can't edit the Traits from here.  See the "**Traits tab**" for more information.
 
 # Horse
-To the right of the Traits is the "**Horse Section**" which shows your current horse and it's details.  To change horse click the "Change Horse" button and select the relevant steed.  Underneath this button is the "Mounted" status.  You can't toggle this from here, you need to do this fro the **Effects Tab**
+To the right of the Traits is the "**Horse Section**" which shows your current horse and it's details.  To change horse click the "Change Horse" button and select the relevant steed.  Underneath this button is the "Mounted" status.  You can't toggle this from here, you need to do this fro the "**Effects Tab**"
 
 # Weapon
 To the right of the Horse section is the "**Weapon Section**" which shows the details of the weapon you are wielding.  To change the weapon click the "Change Weapon" button and select the relevant item.
