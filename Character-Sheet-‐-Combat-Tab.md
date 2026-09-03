@@ -8,7 +8,7 @@ To the right of the Traits is the "**Horse Section**" which shows your current h
 To the right of the Horse section is the "**Weapon Section**" which shows the details of the weapon you are wielding.  To change the weapon click the "Change Weapon" button and select the relevant item.
 
 # Health
-The "**Health Section**" is to the right of the Weapon setcion.  This shows the current Armor Points (calculated from the armor worn - see the **Equip Tab**), your Move rate (you can't currently make a Move roll) and three Status icons - debilitated, unconscious and Near Death.  These status icons can not be changed from here, you need to do this from the **Effects Tab**.
+The "**Health Section**" is to the right of the Weapon setcion.  This shows the current Armor Points (calculated from the armor worn - see the **Equip Tab**) as Armor + Shield, your Move rate (you can't currently make a **Move Roll**) and three Status icons - debilitated, unconscious and Near Death.  These status icons can not be changed from here, you need to do this from the **Effects Tab**.
 
 Underneath the Near Death status icon is a "Wounds and Healing" button - clicking this opens the a new window covering **Wounds and Healing** (follow the link for more details.)
 
