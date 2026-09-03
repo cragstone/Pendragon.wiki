@@ -1,16 +1,16 @@
 The header section contains basic information about the character
 
-Character Name
+* Character Name
 
-Culture
+* Culture
 
-Religion
+* Religion
 
-Homeland
+* Homeland
 
-Family Characteristic
+* Family Characteristic
 
-Distictive Features
+* Distictive Features
 
 
 To the left of the is information is the knights coat of arms - click the image to change it.
