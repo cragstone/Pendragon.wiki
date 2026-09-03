@@ -21,5 +21,5 @@ We'll look at the new sheet sections in more detail:
 * [Events Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Events-Tab)
 * [House Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Family-Tab)
 * [Bio Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Bio-Tab)
-* Effects Tab
+* [Effects Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Effects-Tab)
 
