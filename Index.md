@@ -7,6 +7,7 @@
 * [Character Sheet - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Header-Section)
 * [Character Sheet - Passions Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Passions-Tab)
 * [Character Sheet - Skills Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Skills-Tab)
+* [Character Sheet - Stable Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Stable-Tab)
 * [Character Sheet - Traits Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Traits-Tab)
 * [Character Sheet - Wounds and Healing](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Wounds-and-Healing)
 * [Getting Started](https://github.com/cragstone/Pendragon/wiki/Getting-Started)
