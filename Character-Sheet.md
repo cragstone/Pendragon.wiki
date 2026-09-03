@@ -14,7 +14,7 @@ We'll look at the new sheet sections in more detail:
   * [Wounds and healing](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Wounds-and-Healing)
   * [Combat Action](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Actions)
 * [Traits Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Traits-Tab)
-* Passions Tab
+* [Passions Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Passions-Tab)
 * Skills Tab
 * Equip Tab
 * Stable Tab
