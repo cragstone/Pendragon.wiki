@@ -13,7 +13,7 @@ The "**Health Section**" is to the right of the Weapon setcion.  This shows the 
 Underneath the Near Death status icon is a "**[Wounds and Healing](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Wounds-and-Healing)**" button - clicking this opens the a new window covering **Wounds and Healing** (follow the link for more details.)
 
 # Combat Actions
-Underneath these sections are the "**[Combat Actions[(https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Actions)**" - the first block are the general actions - clicking on the relevant button will start a **Combat Roll** using the relevant action.  At this time not all buttons are activated (you will get a chat message if the action has not yet been implemented).
+Underneath these sections are the "**[Combat Actions](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Actions)**" - the first block are the general actions - clicking on the relevant button will start a **Combat Roll** using the relevant action.  At this time not all buttons are activated (you will get a chat message if the action has not yet been implemented).
 
 Below the general combat actions are four more tabs - Mounted, On Foot, Brawling and Battle.  The first three list combat actions that are relevant to Mounted Combat, Fighting on Foot or Brawling.   The Battle tab lets you select the Posture and Field Position for the character during a battle.  This will be reflected on the appropriate Battle Actor Card.
 
