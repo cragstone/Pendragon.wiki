@@ -4,6 +4,7 @@
 * [Character Sheet - Combat Actions](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Actions)
 * [Character Sheet - Combat Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Tab)
 * [Character Sheet - Equipment Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Equipment-Tab)
+* [Character Sheet - Events Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Events-Tab)
 * [Character Sheet - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Header-Section)
 * [Character Sheet - Passions Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Passions-Tab)
 * [Character Sheet - Skills Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Skills-Tab)
