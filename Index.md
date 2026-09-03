@@ -4,6 +4,7 @@
 * [Character Sheet - Combat Actions](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Actions)
 * [Character Sheet - Combat Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Tab)
 * [Character Sheet - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Header-Section)
+* [Character Sheet - Traits Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Traits-Tab)
 * [Character Sheet - Wounds and Healing](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Wounds-and-Healing)
 * [Getting Started](https://github.com/cragstone/Pendragon/wiki/Getting-Started)
 * [Manor Improvements (Defenses)](https://github.com/cragstone/Pendragon/wiki/Manor-Improvements--(Defenses))
