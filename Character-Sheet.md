@@ -9,7 +9,7 @@ To switch between the two versions you will seea small v1/v2 button at the top r
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/6cd6b117-48a0-4fbb-9b38-07aceb125a87" />
 
 We'll look at the new sheet sections in more detail:
-* [Header Section](https://github.com/cragstone/Pendragon/wiki/Character-%E2%80%90-Header-Section)
+* [Header Section](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Header-Section)
 * [Combat Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Tab)
 * Traits Tab
 * Passions Tab
