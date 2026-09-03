@@ -15,4 +15,6 @@ Remember, Combat Rolls are made from the [Combat Tab](https://github.com/cragsto
 # Gear
 The last section shows all the gear the character has - listing the name and description.
 
+**Please note **that at this time you can not view/edit the underlying Item sheets or Delete the Items.
+
 <img width="892" alt="image" src="https://github.com/user-attachments/assets/66d5c6e3-05a7-40fd-919c-aa6666f1d85e" />
