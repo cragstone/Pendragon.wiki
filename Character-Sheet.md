@@ -18,7 +18,7 @@ We'll look at the new sheet sections in more detail:
 * [Skills Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Skills-Tab)
 * [Equip Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Equipment-Tab)
 * [Stable Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Stable-Tab)
-* Events Tab
+* [Events Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Events-Tab)
 * House Tab
 * Bio Tab
 * Effects Tab
