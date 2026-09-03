@@ -13,7 +13,7 @@ The header section contains basic information about the character
 * Distictive Features
 
 
-To the left of the is information is the knights coat of arms - click the image to change it.
+To the left of this information is the character's coat of arms - click the image to change it.
 
 Beneath the coat of arms is the character's current Glory and associated title - these are populated automatically
 
@@ -31,6 +31,8 @@ Beneath the basic info are the characteristics:
 - hold ALT and click on the characateristic to make an Opposed roll
 
 - hold CTRL and click on the characteristic to make a Fixed Oppossed roll
+
+You can not currently edit the characteristic scores from the V2 sheet (change back to the V1 sheet and go to the **Stats Tab**)
 
 Underneath the characteristics is a blue "tab" bar - click on the relevant title to navigate to that tab
 
