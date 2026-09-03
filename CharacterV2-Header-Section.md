@@ -12,10 +12,11 @@ The header section contains basic information about the character
 
 * Distictive Features
 
+At this time, to alter or delete the Culture, Religion, Homeland of Family Characteristic you will need to toggle back to the V1 sheet)
 
 To the left of this information is the character's coat of arms - click the image to change it.
 
-Beneath the coat of arms is the character's current Glory and associated title - these are populated automatically
+Beneath the coat of arms is the character's current Glory and associated title - these are populated automatically.  You can click on this area to make a **Glory Roll**.
 
 To the right of the character name  is a button (v1) which will toggle the character back to the old v1 sheet
 
@@ -26,11 +27,11 @@ Wounds **game setting turned off, in which case you can edit the current wound t
 
 Beneath the basic info are the characteristics:
 
-- click on the relevant characteristic to make a roll
+- click on the relevant characteristic to make a **roll**
 
-- hold ALT and click on the characateristic to make an Opposed roll
+- hold ALT and click on the characateristic to make an **Opposed roll**
 
-- hold CTRL and click on the characteristic to make a Fixed Oppossed roll
+- hold CTRL and click on the characteristic to make a **Fixed Oppossed roll**
 
 You can not currently edit the characteristic scores from the V2 sheet (change back to the V1 sheet and go to the **Stats Tab**)
 
