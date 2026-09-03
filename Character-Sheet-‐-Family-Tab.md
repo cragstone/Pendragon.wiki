@@ -14,7 +14,7 @@ Next you will see a list of your Squires.  As with Family members you can not cr
 ## Retainers
 This is not yet in use and is for future development.
 
-##Vassals
+## Vassals
 This is not yet in use and is for future development.
 
 <img width="894" height="451" alt="image" src="https://github.com/user-attachments/assets/de92ee14-e095-43c7-b012-5a9dd60b4c88" />
