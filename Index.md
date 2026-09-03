@@ -1,6 +1,7 @@
 * [Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-6th-Edition-Base-Content-Module)
 * [Base Content Module Activation](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
-* [Character Sheet V2](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-Version-2)
+* [Character Sheet V2](https://github.com/cragstone/Pendragon/wiki/Character-Sheet)
+* [Character Sheet - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-%E2%80%90-Header-Section)
 * [Getting Started](https://github.com/cragstone/Pendragon/wiki/Getting-Started)
 * [Manor Improvements (Defenses)](https://github.com/cragstone/Pendragon/wiki/Manor-Improvements--(Defenses))
 * [Pendragon IDs](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs)
