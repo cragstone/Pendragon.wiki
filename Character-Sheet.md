@@ -1,4 +1,4 @@
-The new V2 Character Sheet was initially introduced in v14.13 of the Pendragon system.  This is all the hard work of Johnny Bowtie and is a massive step up on the v1 sheet.
+This page is about the new V2 Character Sheet was initially introduced in v14.13 of the Pendragon system.  This is all the hard work of Johnny Bowtie and is a massive step up on the v1 sheet.  If you want infomation about the V1 sheet please refer to the in-game instructions
 
 It is a work-in-progress and so will develop over time (much like v1 did).  Initially there is some functionality in v1 that isn't available in v2 (e.g. character creation, winter phase, character development) and until v2 covers it all both options are available to you.  Once v2 covers everything v1 does then the intention is to remove v1.  There is also additional functionality in v2 that isn't available in v1 (e.g. the enhanced natural healing and combat options).  We may or may not retrofit the additional functionality to v1 (it's a matter of time, other proirities and importance).
 
