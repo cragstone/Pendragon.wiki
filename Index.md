@@ -1,6 +1,7 @@
 * [Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-6th-Edition-Base-Content-Module)
 * [Base Content Module Activation](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
 * [Character Sheet](https://github.com/cragstone/Pendragon/wiki/Character-Sheet)
+* [Character Sheet - Combat Actions](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Actions)
 * [Character Sheet - Combat Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Tab)
 * [Character Sheet - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Header-Section)
 * [Character Sheet - Wounds and Healing](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Wounds-and-Healing)
