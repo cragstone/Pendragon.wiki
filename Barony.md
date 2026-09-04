@@ -84,7 +84,7 @@ The map tab has an image which you can use to show the Barony.  Click on the ima
 # Notes Tab
 Contains a text box you can add notes about the Barony to.
 
-#GM Tab
+# GM Tab
 Only visible to the GM.  They can add notes about the Barony that they don't want players to see.
 
 **Remember **to change the Ownership of the Barony actor in Foundry to allow the relevant players to see the Barony sheet
