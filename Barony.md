@@ -40,5 +40,53 @@ The "Motte" improvement needs the PID of "i.manorImp.motte" to be classed as a S
 
 <img width="593" alt="image" src="https://github.com/user-attachments/assets/f4c3e5f2-fa9b-47fc-9dac-8b9b094598f5" />
 
+# Mesnie Tab
+This tab lists your army by troop type.
+Ent - is the calculated number of troop you are entitled to based on the Assized Rent
+Emp - enter the number of troops you wish to employ.  You can not hire Vassal Knights.
+Total - this is the total number of troops
+Cost Per - this is the cost to hire each additional troop.
+Total Cost - this is the cost to hire the relevant number of troops.
+
+The last line of the table shows the Baron.
+
+The footer of the table shows the total number of troops and the total cost, including the cost of the troops the barony is entitled to.
+
+<img width="592" alt="image" src="https://github.com/user-attachments/assets/5e653418-af72-4e0f-b1e3-adf9879ae7aa" />
+
+# People Tab
+This is the Baronies retinue.  When a new Barony is created it comes with a certain number of people (see Background Characters for more information) and the cost of these is included in the "Folk Cost" mentioned above.  Please note that the starting when using the Nobles Handbook module adds both a Christian and Pagan Chaplain.  Please delete one of these depending on the Baron's preference.
+
+The table shows, for each person, their name, what type of Background Character they are and their cost.  The cost includes the base cost where they are not part of the starting court (e.g. you hire a Lawyer) plus (for all Background Characters) the additional cost of having a skill rating over 15.
+
+You can view the person's Sheet by clickong on teh eye icon and you can remove them by double clicking the broom icon.
+
+It should be noted that the skill scores are not held on the Background Character sheet (they show the starting variable score such as 2D6+5) - they are actually stroed as skills in the barony (in Foundry terms) but they are linked to the relevant Background character.   Deleting the background character will delete all linked skills, but deleting the skills will not delete the character.
+
+<img width="594" alt="image" src="https://github.com/user-attachments/assets/1588895c-7d56-49f6-88b5-16ed35448789" />
+
+# Skills Tab
+This list of skills is made up of the skills the various Background Characters on the **People Tab** have.  As the Background Characters are added the skills are automatically added and the skill score is rolled.
+
+The list shows the skill name (click on in to make a Skill Roll, using CTRL or ALTto make Fixed Opposed or Opposed rolls), the Background Character the skill is linked to, the skill score and an XP box you can toggle on/off to allow for Skill Improvement rolls.  The "eye" icon will open the Skill sheet and double clicking the "broom" icon will delete the skill.  Deleting the skill does not delete the linked Background Character.
+
+Altering the skill score will automatically update the cost of the Background Character for high value skill scores.
+
+There is a dice icon at the right of the table header that only GMs can see.  Use this to re-roll the skill scores.  This is added because Baronies that are created and stored in a compendium already have the starting skill scores rolled and you may want to re-roll them when they Barony is given to a player.  Please note this re-rolls all skills linked to a Background Character.
+
+You can add skills directly to the Barony using drag and drop.  These skills are not linked to a Background Character and will not incur a cost.  Whilst we don't anticipate this being used often it may be required if you want a specific skill made available,
+
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/884249b3-079b-4a38-a1a6-96d5ae08ea68" />
+
+# Map Tab
+The map tab has an image which you can use to show the Barony.  Click on the image to change it
+
+# Notes Tab
+Contains a text box you can add notes about the Barony to.
+
+#GM Tab
+Only visible to the GM.  They can add notes about the Barony that they don't want players to see.
+
+**Remember **to change the Ownership of the Barony actor in Foundry to allow the relevant players to see the Barony sheet
 
 
