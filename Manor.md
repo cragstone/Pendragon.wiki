@@ -20,7 +20,9 @@ You enter than name of the Barony at the top of the sheet.  You can also change 
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/5a86f087-79a8-4800-a837-e3178bdede78" />
 
 # Improv(ements) Tab
-Drag and drop the appropriate Estate Improvements on the tab.  You can only all improvements excpt Baronial Improvements to a manor.
+Drag and drop the appropriate Estate Improvements on the tab.  You can only all improvements except Baronial Improvements to a manor.
+
+When a new manor is created any Estate Improvements that are flagged as "Starting Improvements" are automatically added.  See "Estate Improvements" for more details.
 
 ## Improvements
 The first table lists the non-defensive improvements added.  The name and type of the improvement is listed.  If the Improvement generates income, was added after the Year Assized and is not 'Ruined' or 'Unavailable' then income is shown (those added before the Year Assized no longer generate separate income as it should be included in the Assized Rent).  The Status of the Improvement is then shown.  The 'eye' icon opens the Improvement sheet and double clicking the 'broom' will remove the improvement
