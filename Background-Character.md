@@ -19,6 +19,6 @@ You can add, view and delete Active Effects here.  The Active Effects will be tr
 # GM Tab
 A place for the GM to add notes that won't be visible to the players.
 
-A Background Character can only be added to a Manor or Barony 
+A Background Character can only be added to a **Manor** or **Barony**. 
 
 <img width="518" alt="image" src="https://github.com/user-attachments/assets/eaf6e3d9-2338-4d49-b4e9-dd6800ad9315" />
