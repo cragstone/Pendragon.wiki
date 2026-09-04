@@ -12,10 +12,10 @@ You enter than name of the Barony at the top of the sheet.  You can also change 
 * Income - this is your income from Improvements (see the Improv tab) - it is calculated for you.
 * Annual Cost - this is the annual cost (not the build cost) of the various Improvements on the manor
 * Army cost - this is the cost of your army and is calculated for you (see the Mesnie tab)
-* Folk cost - this is the cost of your manor folks and is calcualted for you.  It includes the additional costs where their skills are above 15 (see the People tab)
-* Privy Income - this is your net privy income from the Barony - callculated from the values above.
+* Folk cost - this is the cost of your manor folks and is calculated for you.  It includes the additional costs where their skills are above 15 (see the People tab)
+* Privy Income - this is your net privy income from the Barony - calculated from the values above.
 * Defensive Value - the DV is calculated for you (see the Improv tab).  A tooltip gives you a bit more information about how this breaks down.
-* Managed by:  If someone other than your character is managing the estate you can either drop a Character or NPC on the sheet or choose one of the manor folk (see the People tab).  An Actor will take precendence over a member of the manor's retinue.  The appropriate Stewardship skill will be shown if you make one of these choices.  If you have added a Character or NPC you can click the "eye" icon to view the relevant Actor sheet or the "delete" icon to remove them.
+* Managed by:  If someone other than your character is managing the estate you can either drop a Character or NPC on the sheet or choose one of the manor folk (see the People tab).  An Actor will take precedence over a member of the manor's retinue.  The appropriate Stewardship skill will be shown if you make one of these choices.  If you have added a Character or NPC you can click the "eye" icon to view the relevant Actor sheet or the "delete" icon to remove them.
 
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/5a86f087-79a8-4800-a837-e3178bdede78" />
 
@@ -32,7 +32,7 @@ All the defensive improvements are listed in the second table group by defensive
 The DV is then shown along with the Status of the defensive improvement, assuming the status is "Maintained" or "Unmaintained".  
 The DV is then summed by defensive ring and shown in the DV below the table.  There is a tooltip that provides a bit more information.
 
-DVs for multiple Outer Bailiess, Inner Bailies, Mottes and Stronholds are seperated with a "-".  And remember that where a Motte includes a "Motte" improvement (not a Double or Triple Motte) then the value of the relevant Stronghold is addedd to the Motte DV (i.e. Stronghold1 is added to Motte1, Stronghold2 is added to Motte2) etc.
+DVs for multiple Outer Baileys, Inner Baileys, Mottes and Strongholds are separated with a "-".  And remember that where a Motte includes a "Motte" improvement (not a Double or Triple Motte) then the value of the relevant Stronghold is added to the Motte DV (i.e. Stronghold1 is added to Motte1, Stronghold2 is added to Motte2) etc.
 
 The "Motte" improvement needs the PID of "i.manorImp.motte" to be classed as a Single Motte.
 
@@ -62,7 +62,7 @@ It should be noted that the skill scores are not held on the Background Characte
 # Skills Tab
 This list of skills is made up of the skills the various Background Characters on the **People Tab** have.  As the Background Characters are added the skills are automatically added and the skill score is rolled.
 
-The list shows the skill name (click on in to make a Skill Roll, using CTRL or ALTto make Fixed Opposed or Opposed rolls), the Background Character the skill is linked to, the skill score and an XP box you can toggle on/off to allow for Skill Improvement rolls.  The "eye" icon will open the Skill sheet and double clicking the "broom" icon will delete the skill.  Deleting the skill does not delete the linked Background Character.
+The list shows the skill name (click on in to make a Skill Roll, using CTRL or ALT to make Fixed Opposed or Opposed rolls), the Background Character the skill is linked to, the skill score and an XP box you can toggle on/off to allow for Skill Improvement rolls.  The "eye" icon will open the Skill sheet and double clicking the "broom" icon will delete the skill.  Deleting the skill does not delete the linked Background Character.
 
 Altering the skill score will automatically update the cost of the Background Character for high value skill scores.
 
