@@ -7,7 +7,7 @@ You enter than name of the Barony at the top of the sheet.  You can also change 
 
 # Details Tab
 * County - enter the name of the County the barony is part of
-* Leige Lord - enter the name of the Lord to whom the barony owes fealty
+* Liege Lord - enter the name of the Lord to whom the barony owes fealty
 * Year Assized - enter the year the barony was last assized (ownership was transferred)
 * Assized Rent - enter the amount of the assized rent
 * Income - this is your income from Improvements (see the Improv tab) - it is calculated for you.
@@ -17,9 +17,9 @@ You enter than name of the Barony at the top of the sheet.  You can also change 
 * Army cost - this is the cost of your army and is calculated for you (see the Mesnie tab)
 * Baronial expenses - this is the basic cost of running your barony and is calculated for you
 * Folk cost - whilst the basic costs of the people in the barony are covered in the Baronial expenses this is the calculated cost of those additional people hired or where their skills are above 15 (see the People tab)
-* Privy Income - this is your net privy income from the Barony - callculated from the values above.
+* Privy Income - this is your net privy income from the Barony - calculated from the values above.
 * Caput Major - enter the name of the main castle for the barony - the DV (Defensive Value) is calculated for you (see the Improv tab).  A tooltip gives you a bit more information about how this breaks down.
-* Managed by:  If someone other than your character is managing the estate you can either drop a Character or NPC on the sheet or choose one of the barony retinue (see the People tab).  An Actor will take precendence over a member of the barony retinue.  The appropriate Stewardship skill will be shown if you make one of these choices.  If you have added a Character or NPC you can click the "eye" icon to view the relevant Actor sheet or the "delete" icon to remove them.
+* Managed by:  If someone other than your character is managing the estate you can either drop a Character or NPC on the sheet or choose one of the barony retinue (see the People tab).  An Actor will take precedence over a member of the barony retinue.  The appropriate Stewardship skill will be shown if you make one of these choices.  If you have added a Character or NPC you can click the "eye" icon to view the relevant Actor sheet or the "delete" icon to remove them.
 
 <img width="593" alt="image" src="https://github.com/user-attachments/assets/1b901d19-668f-4572-8c42-87a0a698e1ee" />
 
@@ -34,7 +34,7 @@ All the defensive improvements are listed in the second table group by defensive
 The DV is then shown along with the Status of the defensive improvement, assuming the status is "Maintained" or "Unmaintained".  
 The DV is then summed by defensive ring and shown in the DV below the table.  There is a tooltip that provides a bit more information.
 
-DVs for multiple Outer Bailiess, Inner Bailies, Mottes and Stronholds are seperated with a "-".  And remember that where a Motte includes a "Motte" improvement (not a Double or Triple Motte) then the value of the relevant Stronghold is addedd to the Motte DV (i.e. Stronghold1 is added to Motte1, Stronghold2 is added to Motte2) etc.
+DVs for multiple Outer Baileys, Inner Baileys, Mottes and Strongholds are separated with a "-".  And remember that where a Motte includes a "Motte" improvement (not a Double or Triple Motte) then the value of the relevant Stronghold is added to the Motte DV (i.e. Stronghold1 is added to Motte1, Stronghold2 is added to Motte2) etc.
 
 The "Motte" improvement needs the PID of "i.manorImp.motte" to be classed as a Single Motte.
 
@@ -59,7 +59,7 @@ This is the Baronies retinue.  When a new Barony is created it comes with a cert
 
 The table shows, for each person, their name, what type of Background Character they are and their cost.  The cost includes the base cost where they are not part of the starting court (e.g. you hire a Lawyer) plus (for all Background Characters) the additional cost of having a skill rating over 15.
 
-You can view the person's Sheet by clickong on teh eye icon and you can remove them by double clicking the broom icon.
+You can view the person's Sheet by clicking on the eye icon and you can remove them by double clicking the broom icon.
 
 It should be noted that the skill scores are not held on the Background Character sheet (they show the starting variable score such as 2D6+5) - they are actually stroed as skills in the barony (in Foundry terms) but they are linked to the relevant Background character.   Deleting the background character will delete all linked skills, but deleting the skills will not delete the character.
 
