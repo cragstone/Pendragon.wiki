@@ -21,4 +21,4 @@ A place for the GM to add notes that won't be visible to the players.
 
 A Background Character can only be added to a **Manor** or **Barony**. 
 
-<img width="518" alt="image" src="https://github.com/user-attachments/assets/eaf6e3d9-2338-4d49-b4e9-dd6800ad9315" />
+<img width="518" alt="image" src="https://github.com/user-attachments/assets/0a782ea4-2b0f-41a3-934f-651c4452766e" />
