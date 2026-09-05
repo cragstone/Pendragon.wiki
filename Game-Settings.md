@@ -8,14 +8,24 @@ There are a number of Pendragon Game Settings available
 
 * Fumble XP - default is "Unchecked".  If turned off then Automate XP will not be granted in the event of a Fumble. If Automate XP All is turned off then this will have no effect.
 
-<html>
-<body>
-<!--StartFragment-->
-Automate XP On | Automate XP Off
--- | --
-Fumble XP On | XP checks added automatically for Critical, Success & Fumble | Add XP checks manually
-Fumble XP Off | XP checks added automatically for Critical & Success | Add XP checks manually
+<img width="590" height="135" alt="image" src="https://github.com/user-attachments/assets/cc1b873b-d9aa-4301-95cc-4486290710cc" />
 
-<!--EndFragment-->
-</body>
-</html>
+# Dice Roll Options
+* Toggle SHIFT click - default is "Unchecked".  By default when clicking a Check Roll (skill, trait etc) a dialogue box opens asking for things like modifiers. Pressing SHIFT and clicking stops this box from appearing and uses no modifiers (unless set by something else in the game).  Activating this option changes this behaviour so that the default is that no box appears, and using SHIFT + click causes the box to appear.  This is set separately by the person playing the game and can be different for each player.  This does not apply to Horse damage where the SHIFT key is used to apply charging damage.
+* Critical Bonus Adjustment - default is "Checked".  When an opposed or combat roll is made and all parties have a critical bonus due to scores of 20+ then all parties bonuses are reduced by the lowest bonus.  For example, two knights with Sword Skills of 20 (+3) and 20 (+5) would see their Skills reduced to 20 and 20 (+2), respectively. This rule has the effect of putting equally-proficient characters on a more even footing with fewer critical successes overall.
+* Finish Dice Rolls - default is "Unchecked".  When activated the Combat and Opposed Chat Cards will not update until the dice animations have finished if using Dice So Nice
+
+# Display Options
+* Show help icon - default is "Checked". When checked you will see a help icon (question mark in an orange circle) at various places which will link you to the relevant page in this wiki.  Unchecking this option which hide the icons.  This is set separately by the person playing the game and can be different for each player.
+
+# Other Settings
+* Manual Glory - default is "Unchecked".  When activated this setting will add a permanent line at the top of the History/Events table where you can manually enter a Glory Adjustment. The score is persistent so you don't add +10, or -20 - just the current total adjustment. This is aimed at GMs who don't want to have history items for each award.
+* Child Mortality - default is "Checked".  This determines whether child survival rolls and childbirth tragedies are allowed (ticked) or ignored (unticked).
+* Character token default vision - default is "Checked".  This determines whether newly created characters have Token Vision set to off or on. Tick the box to turn it on by default for new characters.
+* Allow relationships - default is "Unchecked".  When Checked this allows the GM to drag and drop and actor on to the character sheet and create a relationship between the two actors.
+* Show Players Party Details - default is "Checked".  The Party Actor type allows several characters to be added allowing for an easy view of the party.  For each character you will see their character image, a HP Bar showing how healthy they are along with the current and max HP values, and a list of Traits, Passions and Skills with a score of 16+.  This option when ticked (the default) allows players to see all of the above. When unticked they will still see the character image and HP bar but not the HP values or the list of Traits, Passions and Skills.
+* When Creating NPCs - When you drop an NPC on to the canvas that has rollable stats, skills, passions or traits you can chose to either Roll the Stats or Ignore them.  This setting lets you set a default option:
+  * Ask - you will always be asked if there are rollable stats
+  * Roll - you will always roll the stats (which will also reset HP and other derived stats to the new calculated values)
+  * Ignore - never roll the stats etc
+
