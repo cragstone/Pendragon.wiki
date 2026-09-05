@@ -1,4 +1,4 @@
-These are improvements added to Manors and Baronies.Data is spread across several tabs
+These are improvements added to Manors and Baronies. Data is spread across several tabs
 
 # Attributes
 * The first action is to choose the type of improvement.  This will alter which fields are available. The options are
@@ -19,7 +19,7 @@ These are improvements added to Manors and Baronies.Data is spread across severa
 * Year Acquired - enter the year the improvement was built/bought/discovered.  Where the improvement generates income it will only be shown on the Manor/Barony where this year is greater than the Year Assized.
 * Status - there are four options
   * Maintained - the annual maintenance costs have been paid
-  * Unmaintained - one year's annual manintenance costs have been missed
+  * Unmaintained - one year's annual maintenance costs have been missed
   * Ruined - more than one year's annual maintenance costs have been missed or the  improvement has been ruined in a battle etc
   * Unavailable - the improvement is not yet built/hasn't been discovered
   Generally income, defensive values etc are not accessible where the status is Ruined or Unavailable
