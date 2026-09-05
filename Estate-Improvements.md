@@ -1,8 +1,8 @@
-These are improvements added to Manors and Baronies.  Data is spread across several tabs
+These are improvements added to Manors and Baronies.Data is spread across several tabs
 
 # Attributes
 * The first action is to choose the type of improvement.  This will alter which fields are available. The options are
-  * Defense
+  * Defense - check [here](https://github.com/cragstone/Pendragon/wiki/Manor-Improvements--(Defenses)) if creating a Motte improvement
   * Enhancement
   * Manor Improvement
   * Investment
