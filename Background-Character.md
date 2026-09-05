@@ -8,7 +8,7 @@ Despite the name, a Background Character is, in Foundry terms, an Item.  The Bac
 * Barony Starting - if ticked this Background Character will automatically be added to a newly created Barony and the Base Annual Cost is set to nil.  Their basic cost is included in the Baronial Expenses figures.
 * Born - when the Background Character is added to a Barony or Mansion you can enter a year of birth.
 * Died - when the Background Character is added to a Barony or Mansion you can enter a year of death.
-* Skills - these are the skills that the Background Character provides to the Barony or Manor.  Drag and drop a skill on to the Item sheet.  You will be given a dialog box asking for the starting skill formula.  You can enter a fixed value or a dice formula.  This will be used to generate the starting skill score when the Background Character is added to a Barony or Manor.  Double click the bin icon to delete the skill.
+* Skills & Traits - these are the skills and traits that the Background Character provides to the Barony or Manor.  Drag and drop a skill or trait on to the Item sheet.  You will be given a dialog box asking for the starting skill formula.  You can enter a fixed value or a dice formula.  If you drop a trait and enter a formula starting with a minus (e.g. -2D6+5) the system will use the opposing trait (e.g. Lustful rather than Chaste).  The formula will be used to generate the starting skill/trait score when the Background Character is added to a Barony or Manor.  Double click the bin icon to delete the skill or trait.
 
 # Description
 You can enter relevant notes etc on this tab
