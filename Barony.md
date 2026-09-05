@@ -74,7 +74,9 @@ Altering the skill/trait score will automatically update the cost of the Backgro
 
 There is a dice icon at the right of the table header that only GMs can see.  Use this to re-roll the skill/trait scores.  This is added because Baronies that are created and stored in a compendium already have the starting skill/trait scores rolled and you may want to re-roll them when they Barony is given to a player.  Please note this re-rolls all skills/traits linked to a Background Character.
 
-You can add skills directly to the Barony using drag and drop.  These skills are not linked to a Background Character and will not incur a cost.  Whilst we don't anticipate this being used often it may be required if you want a specific skill made available.  YOu can not add Traits directly as it is not expected that these will be used to the same degree as skills.
+You can add skills and traits directly to the Barony using drag and drop.  These skills and traits are not linked to a Background Character and will not incur a cost.  Whilst we don't anticipate this being used often it may be required if you want a specific skill/trait made available.  
+
+For traits you can only roll the "main" trait, not the opposed one.  If you want to use the "opposed" version of the trait (e.g. Lustful rather than Chaste) simply change the names in the Trait sheet and, if appropriate, the score.
 
 <img width="594" alt="image" src="https://github.com/user-attachments/assets/7837ce0b-2c89-42b1-9e3c-1d0a63a78cb7" />
 
