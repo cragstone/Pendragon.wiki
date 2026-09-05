@@ -66,17 +66,17 @@ It should be noted that the skill scores are not held on the Background Characte
 <img width="594" alt="image" src="https://github.com/user-attachments/assets/1588895c-7d56-49f6-88b5-16ed35448789" />
 
 # Skills Tab
-This list of skills is made up of the skills the various Background Characters on the **People Tab** have.  As the Background Characters are added the skills are automatically added and the skill score is rolled.
+There are two lists made up of the skills and traits the various Background Characters on the **People Tab** have.  As the Background Characters are added the skills and traits are automatically added and the skill/trait score is rolled.
 
-The list shows the skill name (click on in to make a Skill Roll, using CTRL or ALTto make Fixed Opposed or Opposed rolls), the Background Character the skill is linked to, the skill score and an XP box you can toggle on/off to allow for Skill Improvement rolls.  The "eye" icon will open the Skill sheet and double clicking the "broom" icon will delete the skill.  Deleting the skill does not delete the linked Background Character.
+The list shows the skill/trait name (click on in to make a Skill/Trait Roll, using CTRL or ALTto make Fixed Opposed or Opposed rolls), the Background Character the skill/trait is linked to, the skill/trait score and an XP box you can toggle on/off to allow for Improvement rolls.  The "eye" icon will open the skill/trait sheet and double clicking the "broom" icon will delete the skill/trait.  Deleting the skill/trait does not delete the linked Background Character.
 
-Altering the skill score will automatically update the cost of the Background Character for high value skill scores.
+Altering the skill/trait score will automatically update the cost of the Background Character for high value scores.  
 
-There is a dice icon at the right of the table header that only GMs can see.  Use this to re-roll the skill scores.  This is added because Baronies that are created and stored in a compendium already have the starting skill scores rolled and you may want to re-roll them when they Barony is given to a player.  Please note this re-rolls all skills linked to a Background Character.
+There is a dice icon at the right of the table header that only GMs can see.  Use this to re-roll the skill/trait scores.  This is added because Baronies that are created and stored in a compendium already have the starting skill/trait scores rolled and you may want to re-roll them when they Barony is given to a player.  Please note this re-rolls all skills/traits linked to a Background Character.
 
-You can add skills directly to the Barony using drag and drop.  These skills are not linked to a Background Character and will not incur a cost.  Whilst we don't anticipate this being used often it may be required if you want a specific skill made available,
+You can add skills directly to the Barony using drag and drop.  These skills are not linked to a Background Character and will not incur a cost.  Whilst we don't anticipate this being used often it may be required if you want a specific skill made available.  YOu can not add Traits directly as it is not expected that these will be used to the same degree as skills.
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/884249b3-079b-4a38-a1a6-96d5ae08ea68" />
+<img width="594" alt="image" src="https://github.com/user-attachments/assets/7837ce0b-2c89-42b1-9e3c-1d0a63a78cb7" />
 
 # Map Tab
 The map tab has an image which you can use to show the Barony.  Click on the image to change it
