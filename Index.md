@@ -1,3 +1,4 @@
+* [Background Character (Item)](https://github.com/cragstone/Pendragon/wiki/Background-Character)
 * [Barony (Actor)](https://github.com/cragstone/Pendragon/wiki/Barony)
 * [Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-6th-Edition-Base-Content-Module)
 * [Base Content Module Activation](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
