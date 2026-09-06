@@ -60,15 +60,17 @@ It should be noted that the skill scores are not held on the Background Characte
 <img width="588" alt="image" src="https://github.com/user-attachments/assets/1a76d91f-4351-4bff-908c-ef0ce5dd15ec" />
 
 # Skills Tab
-This list of skills is made up of the skills the various Background Characters on the **People Tab** have.  As the Background Characters are added the skills are automatically added and the skill score is rolled.
+There are two lists made up of the skills and traits the various Background Characters on the **People Tab** have. As the Background Characters are added the skills and traits are automatically added and the skill/trait score is rolled.
 
-The list shows the skill name (click on in to make a Skill Roll, using CTRL or ALT to make Fixed Opposed or Opposed rolls), the Background Character the skill is linked to, the skill score and an XP box you can toggle on/off to allow for Skill Improvement rolls.  The "eye" icon will open the Skill sheet and double clicking the "broom" icon will delete the skill.  Deleting the skill does not delete the linked Background Character.
+The list shows the skill/trait name (click on in to make a Skill/Trait Roll, using CTRL or ALTto make Fixed Opposed or Opposed rolls), the Background Character the skill/trait is linked to, the skill/trait score and an XP box you can toggle on/off to allow for Improvement rolls. The "eye" icon will open the skill/trait sheet and double clicking the "broom" icon will delete the skill/trait. Deleting the skill/trait does not delete the linked Background Character.
 
-Altering the skill score will automatically update the cost of the Background Character for high value skill scores.
+Altering the skill/trait score will automatically update the cost of the Background Character for high value scores.
 
-You can add skills directly to the Manor using drag and drop.  These skills are not linked to a Background Character and will not incur a cost.  Whilst we don't anticipate this being used often it may be required if you want a specific skill made available,
+You can add skills and traits directly to the Barony using drag and drop. These skills and traits are not linked to a Background Character and will not incur a cost. Whilst we don't anticipate this being used often it may be required if you want a specific skill/trait made available.
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/9326e44b-b332-4a1f-ab01-6809e52fe399" />
+For traits you can only roll the "main" trait, not the opposed one. If you want to use the "opposed" version of the trait (e.g. Lustful rather than Chaste) simply change the names in the Trait sheet and, if appropriate, the score.
+
+<img width="591" alt="image" src="https://github.com/user-attachments/assets/4233d81e-43c1-40d8-9c55-a08e0bdc9e5d" />
 
 # Map Tab
 The map tab has an image which you can use to show the Manor.  Click on the image to change it
