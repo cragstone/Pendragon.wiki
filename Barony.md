@@ -57,11 +57,11 @@ The footer of the table shows the total number of troops and the total cost, inc
 # People Tab
 This is the Baronies retinue.  When a new Barony is created it comes with a certain number of people (see Background Characters for more information) and the cost of these is included in the "Folk Cost" mentioned above.  Please note that the starting when using the Nobles Handbook module adds both a Christian and Pagan Chaplain.  Please delete one of these depending on the Baron's preference.
 
-The table shows, for each person, their name, what type of Background Character they are and their cost.  The cost includes the base cost where they are not part of the starting court (e.g. you hire a Lawyer) plus (for all Background Characters) the additional cost of having a skill rating over 15.
+The table shows, for each person, their name, what type of Background Character they are and their cost.  The cost includes the base cost where they are not part of the starting court (e.g. you hire a Lawyer) plus (for all Background Characters) the additional cost of having a skill/trait rating over 15.
 
 You can view the person's Sheet by clicking on the eye icon and you can remove them by double clicking the broom icon.
 
-It should be noted that the skill scores are not held on the Background Character sheet (they show the starting variable score such as 2D6+5) - they are actually stroed as skills in the barony (in Foundry terms) but they are linked to the relevant Background character.   Deleting the background character will delete all linked skills, but deleting the skills will not delete the character.
+It should be noted that the skill/trait scores are not held on the Background Character sheet (they show the starting variable score such as 2D6+5) - they are actually stored as skills/traits in the manor (in Foundry terms) but they are linked to the relevant Background character. Deleting the background character will delete all linked skills/traits, but deleting the skills/traits will not delete the character.
 
 <img width="594" alt="image" src="https://github.com/user-attachments/assets/1588895c-7d56-49f6-88b5-16ed35448789" />
 
