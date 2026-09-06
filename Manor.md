@@ -51,13 +51,13 @@ The footer of the table shows the total number of troops and the total cost.
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/0c51a866-142c-4a27-bfd1-8c40f429437c" />
 
 # People Tab
-This is the Manors retinue.  The table shows, for each person, their name, what type of Background Character they are and their cost.  The cost includes the base cost plus the additional cost of having a skill rating over 15.
+This is the Manors retinue.  The table shows, for each person, their name, what type of Background Character they are and their cost.  The cost includes the base cost plus the additional cost of having a skill/trait rating over 15.
 
 You can view the person's Sheet by clicking on the eye icon and you can remove them by double clicking the broom icon.
 
-It should be noted that the skill scores are not held on the Background Character sheet (they show the starting variable score such as 2D6+5) - they are actually stored as skills in the manor (in Foundry terms) but they are linked to the relevant Background character.   Deleting the background character will delete all linked skills, but deleting the skills will not delete the character.
+It should be noted that the skill/trait scores are not held on the Background Character sheet (they show the starting variable score such as 2D6+5) - they are actually stored as skills/traits in the manor (in Foundry terms) but they are linked to the relevant Background character.   Deleting the background character will delete all linked skills/traits, but deleting the skills/traits will not delete the character.
 
-<img width="588" alt="image" src="https://github.com/user-attachments/assets/1a76d91f-4351-4bff-908c-ef0ce5dd15ec" />
+<img width="589" alt="image" src="https://github.com/user-attachments/assets/f278339c-ab9a-4831-948d-39ba5a8d68b8" />
 
 # Skills Tab
 There are two lists made up of the skills and traits the various Background Characters on the **People Tab** have. As the Background Characters are added the skills and traits are automatically added and the skill/trait score is rolled.
