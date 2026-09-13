@@ -28,4 +28,5 @@ There are a number of Pendragon Game Settings available
   * Ask - you will always be asked if there are rollable stats
   * Roll - you will always roll the stats (which will also reset HP and other derived stats to the new calculated values)
   * Ignore - never roll the stats etc
+* Feast Deck - when running a Feast if you have a Feast Deck then you get some additional functionalty.  The GM Handbook premium module comes with a Feast Deck and by default the system will use that if present.  You can enter the UUID of your own Feast Deck here and it will be used in preference.  If the UUID is invalid you will get a warning if the GM Handbook Feast Deck is being used instead when you turn the Combat in to a Feast from the Combat Tracker. 
 
