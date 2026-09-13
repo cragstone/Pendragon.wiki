@@ -21,7 +21,7 @@ You enter than name of the Barony at the top of the sheet.  You can also change 
 * Caput Major - enter the name of the main castle for the barony - the DV (Defensive Value) is calculated for you (see the Improv tab).  A tooltip gives you a bit more information about how this breaks down.
 * Managed by:  If someone other than your character is managing the estate you can either drop a Character or NPC on the sheet or choose one of the barony retinue (see the People tab).  An Actor will take precedence over a member of the barony retinue.  The appropriate Stewardship skill will be shown if you make one of these choices.  If you have added a Character or NPC you can click the "eye" icon to view the relevant Actor sheet or the "delete" icon to remove them.
 
-<img width="592" alt="image" src="https://github.com/user-attachments/assets/db46f711-e4be-4c40-bb48-1b688205ebe5" />
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/91a6e513-d64f-4b93-82be-4da652984311" />
 
 # Upgrades Tab
 Drag and drop the appropriate Estate Improvements on the tab.  You can only add Baronial Improvements or Defensive to a Barony.
@@ -38,7 +38,7 @@ DVs for multiple Outer Baileys, Inner Baileys, Mottes and Strongholds are separa
 
 The "Motte" improvement needs the PID of "i.manorImp.motte" to be classed as a Single Motte.
 
-<img width="594" alt="image" src="https://github.com/user-attachments/assets/e9d5ca23-9730-4fee-aa92-8642550d23bb" />
+<img width="592" alt="image" src="https://github.com/user-attachments/assets/db46f711-e4be-4c40-bb48-1b688205ebe5" />
 
 # Army Tab
 This tab lists your army by troop type.
@@ -52,7 +52,7 @@ The last line of the table shows the Baron.
 
 The footer of the table shows the total number of troops and the total cost, including the cost of the troops the barony is entitled to.
 
-<img width="593"  alt="image" src="https://github.com/user-attachments/assets/de377eee-1fb1-430b-9fee-b25df6bc25d8" />
+<img width="594" alt="image" src="https://github.com/user-attachments/assets/e9d5ca23-9730-4fee-aa92-8642550d23bb" />
 
 # People Tab
 This is the Baronies retinue.  When a new Barony is created it comes with a certain number of people (see Background Characters for more information) and the cost of these is included in the "Folk Cost" mentioned above.  Please note that the starting when using the Nobles Handbook module adds both a Christian and Pagan Chaplain.  Please delete one of these depending on the Baron's preference.
@@ -63,7 +63,7 @@ You can view the person's Sheet by clicking on the eye icon and you can remove t
 
 It should be noted that the skill/trait scores are not held on the Background Character sheet (they show the starting variable score such as 2D6+5) - they are actually stored as skills/traits in the manor (in Foundry terms) but they are linked to the relevant Background character. Deleting the background character will delete all linked skills/traits, but deleting the skills/traits will not delete the character.
 
-<img width="594" alt="image" src="https://github.com/user-attachments/assets/1588895c-7d56-49f6-88b5-16ed35448789" />
+<img width="593"  alt="image" src="https://github.com/user-attachments/assets/de377eee-1fb1-430b-9fee-b25df6bc25d8" />
 
 # Skills Tab
 There are two lists made up of the skills and traits the various Background Characters on the **People Tab** have.  As the Background Characters are added the skills and traits are automatically added and the skill/trait score is rolled.
@@ -78,7 +78,7 @@ You can add skills and traits directly to the Barony using drag and drop.  These
 
 For traits you can only roll the "main" trait, not the opposed one.  If you want to use the "opposed" version of the trait (e.g. Lustful rather than Chaste) simply change the names in the Trait sheet and, if appropriate, the score.
 
-<img width="594" alt="image" src="https://github.com/user-attachments/assets/7837ce0b-2c89-42b1-9e3c-1d0a63a78cb7" />
+<img width="598" alt="image" src="https://github.com/user-attachments/assets/48ecc6da-acbc-4876-916c-c0bc126cf9b5" />
 
 # Map Tab
 The map tab has an image which you can use to show the Barony.  Click on the image to change it
