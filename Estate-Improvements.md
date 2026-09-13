@@ -42,7 +42,7 @@ You can add Active Effects here - these will impact the Manor or Barony
 # GM Tab
 A space for the GM to add notes that the players won't see
 
-<img width="573" alt="image" src="https://github.com/user-attachments/assets/eb13988c-4ed2-4295-8607-058d191528c0" />
+<img width="525" alt="image" src="https://github.com/user-attachments/assets/e0ac82c5-cdde-4853-ad29-3e1a006d9b7d" />
 
 
 
