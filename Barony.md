@@ -1,6 +1,6 @@
 A Barony is a type of Actor in Foundry.  Information is split across a number of tabs.
 
-<img width="595" alt="image" src="https://github.com/user-attachments/assets/82977b14-36aa-48ca-a145-8f5f5f567b29" />
+<img width="597"  alt="image" src="https://github.com/user-attachments/assets/79212484-65aa-4961-9826-a12c29947dae" />
 
 # Header Section
 You enter than name of the Barony at the top of the sheet.  You can also change the default image for the Barony by clicking on it.
@@ -21,9 +21,9 @@ You enter than name of the Barony at the top of the sheet.  You can also change 
 * Caput Major - enter the name of the main castle for the barony - the DV (Defensive Value) is calculated for you (see the Improv tab).  A tooltip gives you a bit more information about how this breaks down.
 * Managed by:  If someone other than your character is managing the estate you can either drop a Character or NPC on the sheet or choose one of the barony retinue (see the People tab).  An Actor will take precedence over a member of the barony retinue.  The appropriate Stewardship skill will be shown if you make one of these choices.  If you have added a Character or NPC you can click the "eye" icon to view the relevant Actor sheet or the "delete" icon to remove them.
 
-<img width="593" alt="image" src="https://github.com/user-attachments/assets/1b901d19-668f-4572-8c42-87a0a698e1ee" />
+<img width="592" alt="image" src="https://github.com/user-attachments/assets/db46f711-e4be-4c40-bb48-1b688205ebe5" />
 
-# Improv(ements) Tab
+# Upgrades Tab
 Drag and drop the appropriate Estate Improvements on the tab.  You can only add Baronial Improvements or Defensive to a Barony.
 
 ## Improvements
@@ -38,9 +38,9 @@ DVs for multiple Outer Baileys, Inner Baileys, Mottes and Strongholds are separa
 
 The "Motte" improvement needs the PID of "i.manorImp.motte" to be classed as a Single Motte.
 
-<img width="593" alt="image" src="https://github.com/user-attachments/assets/f4c3e5f2-fa9b-47fc-9dac-8b9b094598f5" />
+<img width="594" alt="image" src="https://github.com/user-attachments/assets/e9d5ca23-9730-4fee-aa92-8642550d23bb" />
 
-# Mesnie Tab
+# Army Tab
 This tab lists your army by troop type.
 Ent - is the calculated number of troop you are entitled to based on the Assized Rent
 Emp - enter the number of troops you wish to employ.  You can not hire Vassal Knights.
@@ -52,7 +52,7 @@ The last line of the table shows the Baron.
 
 The footer of the table shows the total number of troops and the total cost, including the cost of the troops the barony is entitled to.
 
-<img width="592" alt="image" src="https://github.com/user-attachments/assets/5e653418-af72-4e0f-b1e3-adf9879ae7aa" />
+<img width="593"  alt="image" src="https://github.com/user-attachments/assets/de377eee-1fb1-430b-9fee-b25df6bc25d8" />
 
 # People Tab
 This is the Baronies retinue.  When a new Barony is created it comes with a certain number of people (see Background Characters for more information) and the cost of these is included in the "Folk Cost" mentioned above.  Please note that the starting when using the Nobles Handbook module adds both a Christian and Pagan Chaplain.  Please delete one of these depending on the Baron's preference.
