@@ -1,6 +1,6 @@
 A Manor is a type of Actor in Foundry.  Information is split across a number of tabs.
 
-<img width="591" alt="image" src="https://github.com/user-attachments/assets/c584b484-e7ce-4b0e-a051-c4ca518f6dbb" />
+<img width="591"  alt="image" src="https://github.com/user-attachments/assets/0b7237bc-f0b3-47bc-8b7a-410e17fa2d64" />
 
 # Header Section
 You enter than name of the Barony at the top of the sheet.  You can also change the default image for the Barony by clicking on it.
@@ -17,10 +17,10 @@ You enter than name of the Barony at the top of the sheet.  You can also change 
 * Defensive Value - the DV is calculated for you (see the Improv tab).  A tooltip gives you a bit more information about how this breaks down.
 * Managed by:  If someone other than your character is managing the estate you can either drop a Character or NPC on the sheet or choose one of the manor folk (see the People tab).  An Actor will take precedence over a member of the manor's retinue.  The appropriate Stewardship skill will be shown if you make one of these choices.  If you have added a Character or NPC you can click the "eye" icon to view the relevant Actor sheet or the "delete" icon to remove them.
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/5a86f087-79a8-4800-a837-e3178bdede78" />
+<img width="592"  alt="image" src="https://github.com/user-attachments/assets/22ab642f-45ca-4bdc-b7e3-199e0b5167ac" />
 
-# Improv(ements) Tab
-Drag and drop the appropriate Estate Improvements on the tab.  You can only all improvements except Baronial Improvements to a manor.
+# Upgrades Tab
+Drag and drop the appropriate Estate Improvements on the tab.  You can add all improvements except Baronial Improvements to a manor.
 
 When a new manor is created any Estate Improvements that are flagged as "Starting Improvements" are automatically added.  See "Estate Improvements" for more details.
 
@@ -36,9 +36,9 @@ DVs for multiple Outer Baileys, Inner Baileys, Mottes and Strongholds are separa
 
 The "Motte" improvement needs the PID of "i.manorImp.motte" to be classed as a Single Motte.
 
-<img width="591" alt="image" src="https://github.com/user-attachments/assets/6c32cc60-cc82-40e5-849d-12fbcc0b7d15" />
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/be7aea33-4ed6-4a50-baa9-1a78d34f0212" />
 
-# Mesnie Tab
+# Army Tab
 This tab lists your army by troop type.
 Ent - is the calculated number of troop you are entitled to based on the Assized Rent
 Emp - enter the number of troops you wish to employ.  .
@@ -48,7 +48,7 @@ Total Cost - this is the cost to hire the relevant number of troops.
 
 The footer of the table shows the total number of troops and the total cost.
 
-<img width="590" alt="image" src="https://github.com/user-attachments/assets/0c51a866-142c-4a27-bfd1-8c40f429437c" />
+<img width="585" alt="image" src="https://github.com/user-attachments/assets/ce08cc68-e457-4ad6-bada-093130fc94e5" />
 
 # People Tab
 This is the Manors retinue.  The table shows, for each person, their name, what type of Background Character they are and their cost.  The cost includes the base cost plus the additional cost of having a skill/trait rating over 15.
@@ -57,7 +57,7 @@ You can view the person's Sheet by clicking on the eye icon and you can remove t
 
 It should be noted that the skill/trait scores are not held on the Background Character sheet (they show the starting variable score such as 2D6+5) - they are actually stored as skills/traits in the manor (in Foundry terms) but they are linked to the relevant Background character.   Deleting the background character will delete all linked skills/traits, but deleting the skills/traits will not delete the character.
 
-<img width="589" alt="image" src="https://github.com/user-attachments/assets/f278339c-ab9a-4831-948d-39ba5a8d68b8" />
+<img width="589" alt="image" src="https://github.com/user-attachments/assets/8494e3aa-3e2c-44eb-8049-716b9c10112c" />
 
 # Skills Tab
 There are two lists made up of the skills and traits the various Background Characters on the **People Tab** have. As the Background Characters are added the skills and traits are automatically added and the skill/trait score is rolled.
@@ -70,7 +70,7 @@ You can add skills and traits directly to the Barony using drag and drop. These 
 
 For traits you can only roll the "main" trait, not the opposed one. If you want to use the "opposed" version of the trait (e.g. Lustful rather than Chaste) simply change the names in the Trait sheet and, if appropriate, the score.
 
-<img width="591" alt="image" src="https://github.com/user-attachments/assets/4233d81e-43c1-40d8-9c55-a08e0bdc9e5d" />
+<img width="592" alt="image" src="https://github.com/user-attachments/assets/2c3c5082-34ea-4e59-9920-c1edb5d02b34" />
 
 # Map Tab
 The map tab has an image which you can use to show the Manor.  Click on the image to change it
