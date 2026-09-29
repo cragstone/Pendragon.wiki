@@ -11,6 +11,7 @@ The data is spread across several tabs.
   *  Enter a value (e.g. 0 or 5)
   *  Enter a formula such as DEX/2 or APP-5.  The system will recognise **dex**, **str**, **con**, **siz **and **app **for stats (it is not case sensitive but won't recognise other languages).  It will also recognise the math symbols + - / *
   *  Or just hit confirm with no entry (it will default to 0) 
+* Click the traschcan icon to delete a skill
 
 When adding an Archetype to a character (either via Drag/Drop or through Character Creation) any skills missing from the character sheet will be added.  Any skills on the character sheet that are not on the Archetype will have their base starting score set to zero.   
 
