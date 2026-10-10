@@ -22,24 +22,24 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Passions tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Passions-Tab)
 
-* Skills tab
+* [Skills tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Skills-Tab)
 
-* Gear tab
+* [Gear tab]
 
-* House tab
+* [House tab]
 
-* Ideals tab
+* [Ideals tab]
 
-* History tab
+* [History tab]
 
-* Bio tab
+* [Bio tab]
 
-* Effects tab
+* [Effects tab]
 
-* Stats tab
+* [Stats tab]
 
-* Winter tab (when Winter Phase or Development phases are turned on)
+* [Winter tab] (when Winter Phase or Development phases are turned on)
 
-* Create tab (when Character Creation is turned on)
+* [Create tab] (when Character Creation is turned on)
 
 <img width="896" height="682" alt="image" src="https://github.com/user-attachments/assets/7c919152-c1ca-47b8-a93a-9a1baac4bf96" />
