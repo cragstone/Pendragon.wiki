@@ -24,7 +24,8 @@ The "Eye" icon opens the Trait sheet where you can edit various elements.  If th
 Details of any directed/obsessed information will be shown at the end.
 
 Clicking on the trait name or the opposed trait name will make a Trait roll.  Clicking on the scales icon will make a Decision Trait roll.  
-See Trait Rolls for more information on these.
+
+See Trait Rolls for more information on these rolls.
 
 ### Help icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
