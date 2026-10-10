@@ -12,7 +12,7 @@ For each passion you will see
 
 **Passion Score** - This excludes any private dishonour
 
-**"Icons"** There is an "Eye" icon - click this to view the Passion sheet and make edits.  If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the passion.
+**Icons** There is an "Eye" icon - click this to view the Passion sheet and make edits.  If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the passion.
 
 As mentioned above the total score for each Court is shown against the Court name. Where the total exceeds 40 then the Court is coloured green and you will need to manually amend one or more passions to reduce the total to 40.
 
