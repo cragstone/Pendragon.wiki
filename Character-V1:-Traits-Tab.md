@@ -19,7 +19,7 @@ The traits are laid out with the
 
 **Opposing trait XP check box** (Click this to toggle it on/off)
 
-The "Eye" icon opens the Trait sheet where you can edit various elements.  If the character sheet is unlocked then there is a "Broom" icon as well - double click this to delete the trait
+**Icons** - There is an "Eye" icon - click this to view the Passion sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the passion.
 
 Details of any directed/obsessed information will be shown at the end.
 
