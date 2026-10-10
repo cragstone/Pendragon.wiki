@@ -18,7 +18,7 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Combat tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Combat-Tab)
 
-* Traits tab
+* [Traits tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Traits-Tab)
 
 * Passions tab
 
