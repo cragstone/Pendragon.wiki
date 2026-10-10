@@ -1,1 +1,1 @@
-Test
+This page is about the Version 1 Character sheet.  If you are looking for the V2 sheet please go [here](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V2)
