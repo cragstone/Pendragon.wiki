@@ -5,7 +5,7 @@ The House tab is made up of five parts
 ## Squires
 Click the "+" icon to add a new squire. The squire displays the following information:
 
-**Squires** - the squire name.  Clicking on the squire's name will cause a Squire Skill roll to be made using the squire skill.
+**Squires** - the squire name with "Deceased" added if they have died.  Clicking on the squire's name will cause a Squire Skill roll to be made using the squire skill.
 
 **Gender**
 
@@ -22,26 +22,37 @@ Click the "+" icon to add a new squire. The squire displays the following inform
 
 ## Family
 
-Family members are listed including their Gender, type, Glory and the year they were born and died.
+Family members are listed including their name (with "Deceased" added if they have died), Gender, type, Age and Glory.
 
 Click the "+" icon to add a new family member.
 
-The "eye" icon lets you view/edit the details and unlocking the character sheet adds a "broom" so you can delete the entries.
-
-Character Creation and Winter Phase can add/edit family members automatically.
+**Icons** There is an "Eye" icon - click this to view the family member sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the family member.
 
 ## Retainers
 
-You can add other non-family members of your household here with the "+" icon. The "eye" and "broom" icons let you view/edit and delete the entries.
+You can add other non-family members of your household here with the "+" icon. Use the "eye" and "broom" icons to you view/edit and delete the entries.
 
-From a system perspective these retainers are Squires
-
-Their age automatically updates at the end of the Winter Phase.
+From a system perspective these retainers are Squires (with either the Maiden or Other sub-type set).
 
 ## Relationships
+If you have set the Relationships [Game Setting](https://github.com/cragstone/Pendragon/wiki/Game-Settings) you can drag and drop Characters or Followers on to this sheet and set up the relationship with that actor.
 
+**Icons** There is an "Eye" icon - click this to view the relationship sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the relationship.
 
 ## Estate
+This displays any Estates (Baronies or Manors) that you have added to the Character (by dragging and dropping them on this character).  The info you will see is
+
+**Estate** - name of the estate
+
+**Typer** - Manor or Barony
+
+**Army Size** - the number of troops the estate has
+
+**Privy Income** - the Privy Income from the estate
+
+**Defensive Value** - the DV of the estate.  A tooltip will show the name of each defensive ring and it's DV.
+
+**Icons** There is an "Eye" icon - click this to view the estate sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to remove the estate from the character sheet (it doesn't delete the underlying Estate).
 
 ### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
