@@ -44,7 +44,7 @@ This displays any Estates (Baronies or Manors) that you have added to the Charac
 
 **Estate** - name of the estate
 
-**Typer** - Manor or Barony
+**Type** - Manor or Barony
 
 **Army Size** - the number of troops the estate has
 
