@@ -2,7 +2,7 @@ This page is about the Version 1 Character sheet.  If you are looking for the V2
 
 The updated V1 character sheet (from system version 14.21) now works with Dark Mode and the colour scheme mostly follows Version2.
 
-To switch between the V1 & V2 click on the small v1/v2 button at the top right of the character sheet - clicking this will toggle between the two versions.
+To switch between the V1 & V2 sheets click on the small v1/v2 button at the top right of the character sheet - clicking this will toggle between the two versions.
 
 The sheet is spilt in to a header section and then a number of tabs.  Some of the tabs will only be available when the relevant [GM tool](https://github.com/cragstone/Pendragon/wiki/GM-Tools) is activated.
 
