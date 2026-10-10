@@ -16,7 +16,7 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Header section](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Header-section)
 
-* Combat tab
+* [Combat tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Combat-Tab)
 
 * Traits tab
 
