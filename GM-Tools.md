@@ -2,20 +2,20 @@ The GM Tools are available from the left hand scene tools in Foundry.  The icon 
 
 The current tools are:
 
-Glory Award
+* Glory Award
 
-Winter Phase
+* Winter Phase
 
-Development Phase
+* Development Phase
 
-Character Creation
+* Character Creation
 
-GM Roll
+* GM Roll
 
-Reset Encounters
+* Reset Encounters
 
-Increase Game Year
+* Increase Game Year
 
-Decrease Game Year
+* Decrease Game Year
 
 Restarting the game (including F5) will turn off the phases. If Winter Phase was active and you restart the game it will be turned off but the Game Year will not be advanced. You can always correct the year manually via the GM tools.
