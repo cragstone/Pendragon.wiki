@@ -42,4 +42,4 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * Create tab (when Character Creation is turned on)
 
-<img width="896" height="682" alt="image" src="https://github.com/user-attachments/assets/3a436322-aed9-4450-8377-5d465f52acdf" />
+<img width="896" height="682" alt="image" src="https://github.com/user-attachments/assets/7c919152-c1ca-47b8-a93a-9a1baac4bf96" />
