@@ -4,7 +4,7 @@ It is a work-in-progress and so will develop over time (much like v1 did).  Init
 
 The new V2 sheet also works with Dark mode.
 
-To switch between the two versions you will seea small v1/v2 button at the top right of the character sheet - clicking this will toggle between the two sheets>
+To switch between the two versions you will seea small v1/v2 button at the top right of the character sheet - clicking this will toggle between the two sheets.
 
 <img width="1500" alt="image" src="https://github.com/user-attachments/assets/6cd6b117-48a0-4fbb-9b38-07aceb125a87" />
 
