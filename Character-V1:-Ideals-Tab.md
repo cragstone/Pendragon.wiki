@@ -1,5 +1,7 @@
 This tab list the Ideals added to the character sheet - either by dragging and dropping them from the Item Directory or compendium, or by them being added via an Archetype.
 
+<img width="889" height="128" alt="image" src="https://github.com/user-attachments/assets/a9710637-eac0-4f55-8a6d-cf400030615c" />
+
 As of system version 14.21 you no longer have to meet the Ideal requirements to add it to the character sheet.
 
 For each Ideal you will see
