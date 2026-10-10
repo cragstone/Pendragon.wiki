@@ -36,5 +36,3 @@ See [Active Effects] for more information on how these are handled in Pendragon.
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
 
 Return to [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
-
-Return to [homepage](https://github.com/cragstone/Pendragon/wiki)
