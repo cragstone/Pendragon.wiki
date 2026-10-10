@@ -20,7 +20,7 @@ The first grid lists the armour your character has with the following layout
 
 **Notes** - the armour notes are displayed but truncated if it's long text. A tooltip shows the full narrative.
 
-**Icons** - There is an "Eye" icon - click this to view the Passion sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the passion.
+**Icons** - There is an "Eye" icon - click this to view the Armour sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the armour.
 
 ## Horses
 
@@ -44,10 +44,7 @@ This is the second grid.  Drag a horse from the Item Directory or Compendium to 
 
 **Care** - the standard of care the horse is receiving
 
-
-Only HP are editable in the grid. The Health and Care ratings affect Horse Survival in the Winter Phase. Use the "Eye" icon to view the details of the horse or unlock the character sheet to show the "Broom" icon and delete a horse. A tooltip over the "MOV" value will show the horses varoius Movement rates.
-
-**Icons** - There is an "Eye" icon - click this to view the Passion sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the passion.
+**Icons** - There is an "Eye" icon - click this to view the Horse sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the horse.
 
 ## Equipment
 
@@ -59,7 +56,7 @@ The third grid is for equipment. The + icon at the right of the grid lets you ad
 
 **Description**
 
-**Icons** - There is an "Eye" icon - click this to view the Passion sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the passion.
+**Icons** - There is an "Eye" icon - click this to view the Equipment sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the equipment.
 
 ### Help icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
