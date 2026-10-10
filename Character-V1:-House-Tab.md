@@ -3,12 +3,22 @@ The House tab is made up of five parts
 <img width="887" height="403" alt="image" src="https://github.com/user-attachments/assets/12d9c67e-a55c-4e2b-a325-cd415d889aae" />
 
 ## Squires
- - click the "+" icon to add a new squire. Use the "Eye" icon to view the details and edit them.
-Clicking on the squire's name will cause a Squire Skill roll to be made using the squire skill Squire Rolls.
+Click the "+" icon to add a new squire. The squire displays the following information:
 
-Clicking on the squire's age will cause a specific squire skill roll to be made using Age - 11
+**Squires** - the squire name.  Clicking on the squire's name will cause a Squire Skill roll to be made using the squire skill.
 
-Note: Winter Phase will automatically increase your squires' age.
+**Gender**
+
+**Age** - Clicking on the squire's age will cause a specific squire skill roll to be made using Age - 11
+
+**Skill** - squire Skill score
+
+**Mod** - the Knightly Skill Modifier
+
+**Glory** - the Squire's Glory
+
+**Icons** There is an "Eye" icon - click this to view the Squire sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the squire.
+
 
 ## Family
 
