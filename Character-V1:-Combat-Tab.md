@@ -36,7 +36,7 @@ The grid shows your weapons. You can drag new weapons from the relevant Items fo
 
 You can click on the "eye" icon to see more information about the weapon and to edit certain fields - which fields are editable will depend on if you are a player or a GM. Unlocking the character sheet adds a "broom" icon and allows you to delete weapons in the grid.
 
-YOu can cliock on the Weapon Name to make a Combat roll, and the "Damage" formula to roll damage.
+You can click on the Weapon Name to make a Combat roll, and the "Damage" formula to roll damage.
 
 See Combat Rolls for more information on how to make a combat roll
 
