@@ -34,7 +34,7 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Bio tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Bio-Tab)
 
-* [Effects tab]
+* [Effects tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Effects-Tab)
 
 * [Stats tab]
 
