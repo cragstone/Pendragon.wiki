@@ -27,8 +27,18 @@ As wounds are added or healed then the current Hit Points will automatically upd
 ## Middle Section
 
 ### Healing Stats
+Here you will see entries for your character's healing Rate (calculated for you) , Aggravation and Deterioration Damage that you can edit at any time. Clicking on the "Natural Healing" icon applies the healing rules and will update wounds.  You can also tick the Chirurgery box if your character has receeived a successful Chirurgery roll after being debilitated.
 
+You will also see the score of the characters horsemanship skill (this is based off the Pendragon ID).
 
+### Weapons
+The grid shows your weapons. You can drag new weapons from the relevant Items folder/compendia. The grid will display the Weapon Name, the relevant skill, your skill score (Value), the damage the weapon does, and the Range or Parry bonus depending on the weapon.
+
+You can click on the "eye" icon to see more information about the weapon and to edit certain fields - which fields are editable will depend on if you are a player or a GM. Unlocking the character sheet adds a "broom" icon and allows you to delete weapons in the grid.
+
+YOu can cliock on the Weapon Name to make a Combat roll, and the "Damage" formula to roll damage.
+
+See Combat Rolls for more information on how to make a combat roll
 
 ## Right Section
 ### Help Icon
