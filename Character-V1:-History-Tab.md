@@ -1,6 +1,6 @@
 There are three parts to the History Tab
 
-<img width="896" height="573" alt="image" src="https://github.com/user-attachments/assets/2b5a80ab-5698-4fea-9af7-d2c7379e91a0" />
+<img width="890" height="544" alt="image" src="https://github.com/user-attachments/assets/0e7e2b4a-3990-4fa4-b5be-81c2583a8741" />
 
 ## Events
 The first table lists the events added to the character.  You can add an event by clicking on the "+" icon.
