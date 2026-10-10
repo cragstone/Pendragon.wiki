@@ -40,6 +40,6 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Winter tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-WinterTab) (when Winter Phase or Development phases are turned on)
 
-* [Create tab] (when Character Creation is turned on)
+* [Create tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Create-Tab) (when Character Creation is turned on)
 
 <img width="896" height="682" alt="image" src="https://github.com/user-attachments/assets/7c919152-c1ca-47b8-a93a-9a1baac4bf96" />
