@@ -5,23 +5,23 @@ The traits tab lists the traits for your character. If there are any missing the
 ### Traits List
 The traits are laid out with the
 
-XP check box (Click this to toggle it on/off)
+**XP check box** (Click this to toggle it on/off)
 
-Trait score
+**Trait score** - if the score is in bold then it is Famous and if it's purple and underlined it is Exalted (a tooltip will also tell you)
 
-Trait name
+**Trait name** - if the Train name is underlined it is an important trait (e.g. a religious trait for Knights)
 
-Scales icon
+**Scales icon**
 
-Opposing Trait name
+**Opposing Trait name** - if the Train name is underlined it is an important trait (e.g. a religious trait for Knights)
 
-Opposing Trait score
+**Opposing Trait score** - if the score is in bold then it is Famous and if it's purple and underlined it is Exalted (a tooltip will also tell you)
 
-Opposing trait XP check box (Click this to toggle it on/off)
+**Opposing trait XP check box** (Click this to toggle it on/off)
 
-Eye icon to open the Trait sheet where you can edit various elements.  If the character sheet is unlocked then there is a broom icon as well - double click this to delete the trait
+The "Eye" icon opens the Trait sheet where you can edit various elements.  If the character sheet is unlocked then there is a "Broom" icon as well - double click this to delete the trait
 
-Details of any directed/obsessed information
+Details of any directed/obsessed information will be shown at the end.
 
 Clicking on the trait name or the opposed trait name will make a Trait roll.  Clicking on the scales icon will make a Decision Trait roll.  
 See Trait Rolls for more information on these.
