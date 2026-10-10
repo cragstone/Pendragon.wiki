@@ -48,7 +48,7 @@ This displays any Estates (Baronies or Manors) that you have added to the Charac
 
 **Army Size** - the number of troops the estate has
 
-**Privy Income** - the Privy Income from the estate
+**Privy Income** - the Privy Income from the estate in Libra/Denarii
 
 **Defensive Value** - the DV of the estate.  A tooltip will show the name of each defensive ring and it's DV.
 
