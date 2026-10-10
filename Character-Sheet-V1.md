@@ -20,7 +20,7 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Traits tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Traits-Tab)
 
-* Passions tab
+* [Passions tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Passions-Tab)
 
 * Skills tab
 
