@@ -12,7 +12,7 @@ For each Ideal you will see
 
 **Joined** - if you have joined the Ideal (become Knighted, agreed to take a seat at The Round Table) the heart will be red, otherwise it will be grey.  Active Effects on the ideal will only be applied to the character if they have joined the group.
 
-**Icons** There is an "Eye" icon - click this to view the estate sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to remove the estate from the character sheet (it doesn't delete the underlying Estate).
+**Icons** There is an "Eye" icon - click this to view the Ideal sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the Ideal.
 
 ### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
