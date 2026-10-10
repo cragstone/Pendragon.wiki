@@ -18,6 +18,7 @@
 * [Character Sheet V2 - Wounds and Healing](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Wounds-and-Healing)
 * [Estate Improvements (Item)](https://github.com/cragstone/Pendragon/wiki/Estate-Improvements)
 * [Game Settings](https://github.com/cragstone/Pendragon/wiki/Game-Settings)
+* [GM Tools](https://github.com/cragstone/Pendragon/wiki/GM-Tools)
 * [Getting Started](https://github.com/cragstone/Pendragon/wiki/Getting-Started)
 * [Manor (Actor)](https://github.com/cragstone/Pendragon/wiki/Manor)
 * [Manor Improvements (Defenses)](https://github.com/cragstone/Pendragon/wiki/Manor-Improvements--(Defenses))
