@@ -1,5 +1,7 @@
 There is a plethora of character information for you to record here.
 
+<img width="888" height="449" alt="image" src="https://github.com/user-attachments/assets/01c9b695-7ee0-4188-b52d-cfa19b0a030c" />
+
 ## Character Information
 **Archetype** **
 
