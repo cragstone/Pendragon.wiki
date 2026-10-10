@@ -17,3 +17,8 @@ For each passion you will see
 As mentioned above the total score for each Court is shown against the Court name. Where the total exceeds 40 then the Court is coloured green and you will need to manually amend one or more passions to reduce the total to 40.
 
 Click on the Passion name to make a Passion Roll.   See Passion Rolls for more information on making rolls.
+
+### Help Icon
+At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
+
+Return to [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
