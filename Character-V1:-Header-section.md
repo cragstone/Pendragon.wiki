@@ -33,3 +33,10 @@ Just above the right hand (character) image are three icons
 **Padlock** - clicking this toggles the character sheet between locked (which prevents some entries be edited or items deleted) and unlocked.
 
 **Help icon** - unless you've turned the Help [Game Setting](https://github.com/cragstone/Pendragon/wiki/Game-Settings) off the Orange question mark icon will link you to this Wiki and will open it at the relevant page.
+
+### Tab Bar
+A list of available tabs is at the bottom of this section - click on the relevant tab name to open that tab.
+
+<img width="897" height="238" alt="image" src="https://github.com/user-attachments/assets/513db8bd-7949-4884-9649-721968bdf97c" />
+
+Return to [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
