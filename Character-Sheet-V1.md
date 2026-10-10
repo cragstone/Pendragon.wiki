@@ -14,7 +14,7 @@ If the character sheet is unlocked the "Eye" icon will be supplemented with a "B
 ### **Section on the character sheet**
 The sheet is spilt in to a header section and then a number of tabs.  Some of the tabs will only be available when the relevant [GM tool](https://github.com/cragstone/Pendragon/wiki/GM-Tools) is activated.
 
-* Header section
+* [Header section](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Header-section)
 
 * Combat tab
 
