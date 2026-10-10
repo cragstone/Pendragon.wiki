@@ -19,7 +19,7 @@ If you have set the "Manual Glory" [Game Setting](https://github.com/cragstone/P
 Two areas to record basic equestion notes and jousting wins/losses
 
 ## Passive Glory
-This grid shows the passive glory due from various elements of the game.  Glory from Estates, and Other can be entered.  The total will be applied as part of the Winter Phase, generating a new History event.
+This grid shows the passive glory due from various elements of the game.  Glory from Estates, and Other can be entered.  The total will be applied as part of the Winter Phase, generating a new History event.  "Earned in Year" (available until v14.20) has been replaced with the Manual Glory option above.
 
 ### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
