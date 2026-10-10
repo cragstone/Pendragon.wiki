@@ -30,8 +30,8 @@ As wounds are added or healed then the current Hit Points will automatically upd
 
 
 
-
-Help Icon
+## Right Section
+### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
 
 Return to [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
