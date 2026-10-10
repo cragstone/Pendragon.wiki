@@ -1,7 +1,7 @@
 There is a plethora of character information for you to record here.
 
 ## Character Information
-Age - this is automatically calculated for you based on the year the character was born (see below) and the in game year (see Game Year (GM only)). If you want to change the character's age, alter the year they were born.
+Archetype **
 
 Culture **
 
@@ -13,9 +13,19 @@ Class **
 
 Lord - manually enter your Lord
 
-Heir - tick box to show if you are the family heir. Double click to toggle it
+Residence - where you currently live
 
 Born - unlock the character sheet to edit/enter the year of birth. If using the Character Generation Wizard this will be added automatically. Alter this value if you want to change the characters age.
+
+Age - this is automatically calculated for you based on the year the character was born (see below) and the in game year. If you want to change the character's age, alter the year they were born.  If the year Died has been populated this caps the age of the character.
+
+Died - unlock the character sheet to edit/enter the year they died. 
+
+Parent's Class - an optional field where you can record the class of the character's parents
+
+Gender - the character's gender
+
+Heir - tick box to show if you are the family heir. Click the box to toggle it
 
 Standard of Living - this is entered via the Winter Phase
 
@@ -28,7 +38,6 @@ Motto - enter your family motto
 Heraldry - enter a description of your coat of arms
 
 Distinctive Features - enter the details here. This may be part populated if you use the Character Generation Wizard.
-
 
 ** These entries will be automatically populated if a relevant item is dragged to the character sheet or is populated using the Character Generation Wizard. In these cases unlocking the character sheet will let you delete the item from the sheet. Otherwise the entry can be manually typed in but no associated benefits are granted. Clicking on the name of the Class, Relgion etc (not the title) will open up the Item Sheet for viewing.
 
