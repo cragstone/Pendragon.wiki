@@ -13,13 +13,13 @@ Clicking these checkboxes will toggle them on and off. The first three statuses 
 
 **Move** - your movement rate is automatically calculated. You can click on "Move" to make a roll against your Movement Score
 
-**Glory **- your Glory is automatically calculated from items on the "Events tab" - see later. Clicking on the word Glory will make a Glory skill roll based on current Glory /1000
+**Glory** - your Glory is automatically calculated from items on the "Events tab" - see later. Clicking on the word Glory will make a Glory skill roll based on current Glory /1000
 
-**Damage **- this is calculated automatically and applied to the relevant weapons on the Combat Tab
+**Damage** - this is calculated automatically and applied to the relevant weapons on the Combat Tab
 
-**Armour **- this is calculated automatically from armour & shields on the Equipment tab that are marked as equipped. The two values displayed are AP from armour and shield respectively
+**Armour** - this is calculated automatically from armour & shields on the Equipment tab that are marked as equipped. The two values displayed are AP from armour and shield respectively
 
-**Money **shown as Libra and Denarii - you can edit this.
+**Money** shown as Libra and Denarii - you can edit this.
 
 ### Images
 
