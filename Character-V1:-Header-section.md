@@ -1,5 +1,7 @@
 The Header Section of the character sheet is split in to several elements
 
+<img width="897" height="238" alt="image" src="https://github.com/user-attachments/assets/513db8bd-7949-4884-9649-721968bdf97c" />
+
 ### Characteristics 
 To see a detailed breakdown or adjust certain values you need to go to the Stats Tab.   You can click on the characteristic name (e.g. SIZ) to make a Characteristic Roll.   See Characteristic Roll for how more info on characteristic rolls.
 
@@ -36,7 +38,5 @@ Just above the right hand (character) image are three icons
 
 ### Tab Bar
 A list of available tabs is at the bottom of this section - click on the relevant tab name to open that tab.
-
-<img width="897" height="238" alt="image" src="https://github.com/user-attachments/assets/513db8bd-7949-4884-9649-721968bdf97c" />
 
 Return to [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
