@@ -1,1 +1,35 @@
-Header section
+The Header Section of the character sheet is split in to several elements
+
+### Characteristics 
+To see a detailed breakdown or adjust certain values you need to go to the Stats Tab.   You can click on the characteristic name (e.g. SIZ) to make a Characteristic Roll.   See Characteristic Roll for how more info on characteristic rolls.
+
+### Statuses
+Clicking these checkboxes will toggle them on and off. The first three statuses will automatically toggle on if appropriate as you take wounds (more about this in the wounds page).
+
+### Derived Stats
+**Hit Points** show current and maximum HP. These are automatically calculated and updated for you (unless you have turned off Track Wounds in [Game Settings](https://github.com/cragstone/Pendragon/wiki/Game-Settings) in which case you manually enter current HP)
+
+**Move** - your movement rate is automatically calculated. You can click on "Move" to make a roll against your Movement Score
+
+**Glory **- your Glory is automatically calculated from items on the "Events tab" - see later. Clicking on the word Glory will make a Glory skill roll based on current Glory /1000
+
+**Damage **- this is calculated automatically and applied to the relevant weapons on the Combat Tab
+
+**Armour **- this is calculated automatically from armour & shields on the Equipment tab that are marked as equipped. The two values displayed are AP from armour and shield respectively
+
+**Money **shown as Libra and Denarii - you can edit this.
+
+### Images
+
+There are two images, the one on the left is for the character's Coat of Arms and has a tooltip which shows the heraldry description.
+
+The right hand image is for a character portrait.
+
+### Icons
+
+Just above the right hand (character) image are three icons
+**v1/v2** - this will let you toggle between the two versions of the character sheet
+
+**Padlock** - clicking this toggles the character sheet between locked (which prevents some entries be edited or items deleted) and unlocked.
+
+**Help icon** - unless you've turned the Help [Game Setting](https://github.com/cragstone/Pendragon/wiki/Game-Settings) off the Orange question mark icon will link you to this Wiki and will open it at the relevant page.
