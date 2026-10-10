@@ -5,6 +5,7 @@
 * [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
   * [Character Sheet V1 - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Header-section)
   * [Character Sheet V1 - Combat Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Combat-Tab)
+  * [Character Sheet V1 - Traits Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Traits-Tab)
 * [Character Sheet V2](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V2)
   * [Character Sheet V2 - Bio Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Bio-Tab)
   * [Character Sheet V2 - Combat Actions](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Combat-Actions)
