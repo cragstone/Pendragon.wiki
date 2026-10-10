@@ -36,7 +36,7 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Effects tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Effects-Tab)
 
-* [Stats tab]
+* [Stats tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Stats-Tab)
 
 * [Winter tab] (when Winter Phase or Development phases are turned on)
 
