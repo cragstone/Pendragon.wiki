@@ -2,7 +2,7 @@ There are three grids on this tab - Armour, Horses and Equipment (remember, Weap
 
 <img width="890" height="451" alt="image" src="https://github.com/user-attachments/assets/e5c90178-18d6-4d18-b96b-a6becd406b01" />
 
-### Armour
+## Armour
 
 Click on the "+" icon to create a new piece of armour, or drag an piece of Armour from the Item Directory or a compendium.
 
@@ -22,7 +22,7 @@ The first grid lists the armour your character has with the following layout
 
 **Icons** - There is an "Eye" icon - click this to view the Passion sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the passion.
 
-### Horses
+## Horses
 
 This is the second grid.  Drag a horse from the Item Directory or Compendium to add a new steed, or click the "+" icon.  The information displayed for each horse is as follows:
 
@@ -49,7 +49,7 @@ Only HP are editable in the grid. The Health and Care ratings affect Horse Survi
 
 **Icons** - There is an "Eye" icon - click this to view the Passion sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the passion.
 
-### Equipment
+## Equipment
 
 The third grid is for equipment. The + icon at the right of the grid lets you add a new piece of equipment and a pop up box will ask for the relevant information. The layout of the grid will show:
 
