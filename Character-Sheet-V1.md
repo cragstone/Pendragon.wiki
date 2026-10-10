@@ -30,7 +30,7 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Ideals tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Ideals-Tab)
 
-* [History tab]
+* [History tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-History-Tab)
 
 * [Bio tab]
 
