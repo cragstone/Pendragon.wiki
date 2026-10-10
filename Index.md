@@ -8,7 +8,7 @@
   * [Character Sheet V1 - Traits Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Traits-Tab)
   * [Character Sheet V1 - Passions Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Passions-Tab)
   * [Character Sheet V1 - Skills Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Skills-Tab)
-  * [Character Sheet V1 - Gear Tab]
+  * [Character Sheet V1 - Gear Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Gear-Tab)
   * [Character Sheet V1 - House Tab]
   * [Character Sheet V1 - Ideals Tab]
   * [Character Sheet V1 - History Tab]
