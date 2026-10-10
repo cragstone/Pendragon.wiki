@@ -26,7 +26,7 @@ The sheet is spilt in to a header section and then a number of tabs.  Some of th
 
 * [Gear tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Gear-Tab)
 
-* [House tab]
+* [House tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-House-Tab)
 
 * [Ideals tab]
 
