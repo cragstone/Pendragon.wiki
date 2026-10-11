@@ -21,7 +21,7 @@ The following options are only visible when the Item is on an actor
 
 **Equipped** - a toggle box which needs to be ticked for a character to gain the benefit of the armour
 
-* Degraded - a toggle box which shows the armour has lost Armour Points due to a poor standard of living in line with the Winter Phase rules
+**Degraded** - a toggle box which shows the armour has lost Armour Points due to a poor standard of living in line with the Winter Phase rules
 
 ## Description
 Use this to enter a longer description for the armor or shield
