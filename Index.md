@@ -6,10 +6,10 @@
   * [CCI: Drawing Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Drawing-Toggle)
   * [CCI: Light Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Light-Toggle)
   * [CCI: Map Note Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Map-Note-Toggle)
-  * [CCI: Open Document]
-  * [CCI: Play Sound]
-  * [CCI: Tile Toggle]
-  * [CCI: To Scene]
+  * [CCI: Open Document](https://github.com/cragstone/Pendragon/wiki/CCI:-Open-Document)
+  * [CCI: Play Sound](https://github.com/cragstone/Pendragon/wiki/CCI:-Play-Sound)
+  * [CCI: Tile Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Tile-Toggle)
+  * [CCI: To Scene](https://github.com/cragstone/Pendragon/wiki/CCI:-To-Scene)
 * [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
   * [Character Sheet V1 - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Header-section)
   * [Character Sheet V1 - Combat Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Combat-Tab)
