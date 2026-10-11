@@ -12,7 +12,7 @@ The current options are:
 
 * [CCI: Light Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Light-Toggle)
 
-CCI: Map Note Toggle
+* [CCI: Map Note Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Map-Note-Toggle)
 
 CCI: Open Document
 
