@@ -8,7 +8,7 @@ It also has some other functions that the inbuilt Foundry Behaviours layer doesn
 
 The current options are:
 
-CCI: Drawing Toggle
+* [CCI: Drawing Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Drawing-Toggle)
 
 CCI: Light Toggle
 
