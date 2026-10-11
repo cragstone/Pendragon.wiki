@@ -29,8 +29,13 @@ You may want to have a custom version of the Awareness skill - duplicate the exi
 There are some PIDs that the system uses and shouldn't be changed
 
 **i.manorImp.motte** - Motte Defensive Improvement - used for a single motte so that the Defensive Value of the motte ring is enhanced by the stronghold DV
+
 **i.skill.charge** - Charge skill - used in combat actions
+
 **i.skill.horsemanship** - Horsemanship skill - used in combat actions
+
 **i.skill.charge** - Charge skill - used in combat actions
+
 ****rt..religion** - Religion table used in character generation**
+
 **rt..blessed-birth** - Blessed birth table used in Winter Phase
