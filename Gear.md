@@ -1,11 +1,11 @@
 This is for miscellaneous equipment on the character sheet and is made up of
 
 ## Attributes
-**Name**
+**Name** - name of the item
 
-**Quantity**
+**Quantity** - how many the character has
 
-**Price ** - in Libra/denarii
+**Price** - in Libra/denarii
 
 Unlike other items the price is on the main sheet and not under the description tab.
 
