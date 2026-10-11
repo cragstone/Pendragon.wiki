@@ -56,4 +56,5 @@
 * [Manor (Actor)](https://github.com/cragstone/Pendragon/wiki/Manor)
 * [Manor Improvements (Defenses)](https://github.com/cragstone/Pendragon/wiki/Manor-Improvements--(Defenses))
 * [Party Sheet](https://github.com/cragstone/Pendragon/wiki/Party-Sheet)
+* [Passion (Item)](https://github.com/cragstone/Pendragon/wiki/Passion)
 * [Pendragon IDs](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs)
