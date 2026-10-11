@@ -37,4 +37,5 @@
 * [Getting Started](https://github.com/cragstone/Pendragon/wiki/Getting-Started)
 * [Manor (Actor)](https://github.com/cragstone/Pendragon/wiki/Manor)
 * [Manor Improvements (Defenses)](https://github.com/cragstone/Pendragon/wiki/Manor-Improvements--(Defenses))
+* [Party Sheet](https://github.com/cragstone/Pendragon/wiki/Party-Sheet)
 * [Pendragon IDs](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs)
