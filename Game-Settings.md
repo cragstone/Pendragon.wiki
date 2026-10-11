@@ -20,28 +20,39 @@ Default is "Checked".  This determines whether newly created characters have Tok
 ### Allow relationships
 Default is "Unchecked".  When Checked this allows the GM to drag and drop and actors on to the character sheet and create a relationship between the two actors.
 
+### Age Youth Ends
+Characters classified as Youth have their stats automatically reduced and Chaste/Lustful trait hidden.  The default age where these adjustments end is 13, but you can alter this.  If you want to turn this effect off set the value to zero.
 
-# XP Check Options
-* Automate XP - default is "Unchecked".  If this option is turned on then any skill, trait or passion will get an XP check added whenever a Critical, Success or Fumble is rolled. Traits that are fumbled award the XP check to the opposing trait. When using a weapon the XP check is applied to the relevant skill. You can still manually check and uncheck the XP boxes on individual skills etc.  An Inquiry Roll, Dodge or Evade combat action will not automatically add an XP check.
+## XP Check Options
+### Automate XP
+Default is "Unchecked".  If this option is turned on then any skill, trait or passion will get an XP check added whenever a Critical, Success or Fumble is rolled. Traits that are fumbled award the XP check to the opposing trait. When using a weapon the XP check is applied to the relevant skill. You can still manually check and uncheck the XP boxes on individual skills etc.  An Inquiry Roll, Dodge or Evade combat action will not automatically add an XP check.
 
-* Fumble XP - default is "Unchecked".  If turned off then Automate XP will not be granted in the event of a Fumble. If Automate XP All is turned off then this will have no effect.
+### Fumble XP
+Default is "Unchecked".  If turned off then Automate XP will not be granted in the event of a Fumble. If Automate XP All is turned off then this will have no effect.
 
-<img width="590" height="135" alt="image" src="https://github.com/user-attachments/assets/cc1b873b-d9aa-4301-95cc-4486290710cc" />
+## Dice Roll Options
+### Toggle SHIFT click 
+Default is "Unchecked".  By default when clicking a Check Roll (skill, trait etc) a dialogue box opens asking for things like modifiers. Pressing SHIFT and clicking stops this box from appearing and uses no modifiers (unless set by something else in the game).  Activating this option changes this behaviour so that the default is that no box appears, and using SHIFT + click causes the box to appear.  This is set separately by the person playing the game and can be different for each player.  This does not apply to Horse damage where the SHIFT key is used to apply charging damage.
 
-# Dice Roll Options
-* Toggle SHIFT click - default is "Unchecked".  By default when clicking a Check Roll (skill, trait etc) a dialogue box opens asking for things like modifiers. Pressing SHIFT and clicking stops this box from appearing and uses no modifiers (unless set by something else in the game).  Activating this option changes this behaviour so that the default is that no box appears, and using SHIFT + click causes the box to appear.  This is set separately by the person playing the game and can be different for each player.  This does not apply to Horse damage where the SHIFT key is used to apply charging damage.
-* Critical Bonus Adjustment - default is "Checked".  When an opposed or combat roll is made and all parties have a critical bonus due to scores of 20+ then all parties bonuses are reduced by the lowest bonus.  For example, two knights with Sword Skills of 20 (+3) and 20 (+5) would see their Skills reduced to 20 and 20 (+2), respectively. This rule has the effect of putting equally-proficient characters on a more even footing with fewer critical successes overall.
-* Finish Dice Rolls - default is "Unchecked".  When activated the Combat and Opposed Chat Cards will not update until the dice animations have finished if using Dice So Nice
+### Critical Bonus Adjustment
+Default is "Checked".  When an opposed or combat roll is made and all parties have a critical bonus due to scores of 20+ then all parties' bonuses are reduced by the lowest bonus.  For example, two knights with Sword Skills of 20 (+3) and 20 (+5) would see their Skills reduced to 20 and 20 (+2), respectively. This rule has the effect of putting equally-proficient characters on a more even footing with fewer critical successes overall.
 
-# Display Options
-* Show help icon - default is "Checked". When checked you will see a help icon (question mark in an orange circle) at various places which will link you to the relevant page in this wiki.  Unchecking this option which hide the icons.  This is set separately by the person playing the game and can be different for each player.
+### Finish Dice Rolls
+Default is "Unchecked".  When activated the Combat and Opposed Chat Cards will not update until the dice animations have finished if using Dice So Nice, to maintain the suspense of a roll.
 
-# Other Settings
+## Display Options
+### Show help icon
+Default is "Checked". When checked you will see a help icon (question mark in an orange circle) at various places which will link you to the relevant page in this wiki.  Unchecking this option which hide the icons.  This is set separately by the person playing the game and can be different for each player.
 
-* Show Players Party Details - default is "Checked".  The Party Actor type allows several characters to be added allowing for an easy view of the party.  For each character you will see their character image, a HP Bar showing how healthy they are along with the current and max HP values, and a list of Traits, Passions and Skills with a score of 16+.  This option when ticked (the default) allows players to see all of the above. When unticked they will still see the character image and HP bar but not the HP values or the list of Traits, Passions and Skills.
-* When Creating NPCs - When you drop an NPC on to the canvas that has rollable stats, skills, passions or traits you can chose to either Roll the Stats or Ignore them.  This setting lets you set a default option:
+## Other Settings
+### Show Players Party Details
+Default is "Checked".  The Party Actor type allows several characters to be added allowing for an easy view of the party.  For each character you will see their character image, a HP Bar showing how healthy they are along with the current and max HP values, and a list of Traits, Passions and Skills with a score of 16+.  This option when ticked (the default) allows players to see all of the above. When unticked they will still see the character image and HP bar but not the HP values or the list of Traits, Passions and Skills.
+
+### When Creating NPCs
+When you drop an NPC that has rollable stats, skills, passions or traits on to the canvas you can chose to either Roll the Stats or Ignore them.  This setting lets you choose a default option:
   * Ask - you will always be asked if there are rollable stats
   * Roll - you will always roll the stats (which will also reset HP and other derived stats to the new calculated values)
   * Ignore - never roll the stats etc
-* Feast Deck - when running a Feast if you have a Feast Deck then you get some additional functionalty.  The GM Handbook premium module comes with a Feast Deck and by default the system will use that if present.  You can enter the UUID of your own Feast Deck here and it will be used in preference.  If the UUID is invalid you will get a warning if the GM Handbook Feast Deck is being used instead when you turn the Combat in to a Feast from the Combat Tracker. 
 
+### Feast Deck
+When running a Feast if you have a Feast Deck then you get some additional functionalty.  The GM Handbook premium module comes with a Feast Deck and by default the system will use that if present.  You can enter the UUID of your own Feast Deck here and it will be used in preference.  If the UUID is invalid you will get a warning that the GM Handbook Feast Deck is being used instead when you turn the Combat in to a Feast from the Combat Tracker. 
