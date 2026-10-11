@@ -6,15 +6,15 @@ If the icon is red then a PID hasn't been set and you (or your GM) should resolv
 
 There are three parts of the PID
 
-Document Header Type (e.g. "i" for item or "a" for actor). This is set automatically
+**Document Header Type** (e.g. "i" for item or "a" for actor). This is set automatically
 
-Document Type (e.g. 'skill', 'character' although this can be blank in cases of tables, journals etc). This will be set automatically.
+**Document Type** (e.g. 'skill', 'character' although this can be blank in cases of tables, journals etc). This will be set automatically.
 
-Keyword - this is what you need to set, although the wand icon next to the input box will auto populate it for you.
+**Keyword** - this is what you need to set, although the wand icon next to the input box will auto populate it for you.
 
 The PID will let the system identify what an item is, irrespective of what's its called. For example PID 'i.skill.firstaid' will tell the system that this is the First Aid Skill, even if you've called the skill 'Medicine'.
 
-In addition you also set the game language (e.g. EN for English) and a Priority. When looking for a PID the system will return the document with the highest priority in your language.
+In addition you also set the game **language** (e.g. EN for English) and a **Priority**. When looking for a PID the system will return the document with the highest priority in your language.
 
 <img width="893" height="306" alt="image" src="https://github.com/user-attachments/assets/9a32c7f2-be28-4bf9-9ade-3b3a43db4c72" />
 
