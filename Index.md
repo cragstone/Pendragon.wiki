@@ -52,6 +52,7 @@
 * [History (Item)](https://github.com/cragstone/Pendragon/wiki/History)
 * [Homeland (Item)](https://github.com/cragstone/Pendragon/wiki/Homeland)
 * [Horse (Item)](https://github.com/cragstone/Pendragon/wiki/Horse)
+* [Ideal (Item)](https://github.com/cragstone/Pendragon/wiki/Ideal)
 * [Manor (Actor)](https://github.com/cragstone/Pendragon/wiki/Manor)
 * [Manor Improvements (Defenses)](https://github.com/cragstone/Pendragon/wiki/Manor-Improvements--(Defenses))
 * [Party Sheet](https://github.com/cragstone/Pendragon/wiki/Party-Sheet)
