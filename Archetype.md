@@ -8,7 +8,7 @@ The data is spread across several tabs.
 * Then enter the maximum starting value if selecting your stats
 * And then enter the maximum for the stat after character creation.  Do not include any adjustment for cultural bonuses, they will be applied by the culture.
 * Now drag and drop an Ideal for the archetype - this will determine the skills, traits etc that you need to meet to become a Knight, Lady etc.
-* Now add the classes that are part of this Archetype.  When dropping a class on the sheet you will be asked for an Age - the normal maximum age for someone in this class (e.g. 21 for a squire).  This is essentially used to show the classes in order of progression.  For full/final classes (e.g. House Knight or Mercenary Knight) leave this blank.
+* Now add the classes that are part of this Archetype.  They classes are ordered by Age to show the progression through the Archetype.
 
 <img width="601" height="597" alt="image" src="https://github.com/user-attachments/assets/6494a178-c132-42a6-8d27-a464fcdbc694" />
 
