@@ -16,10 +16,10 @@ The current options are:
 
 * [CCI: Open Document](https://github.com/cragstone/Pendragon/wiki/CCI:-Open-Document)
 
-* [CCI: Play Sound]
+* [CCI: Play Sound](https://github.com/cragstone/Pendragon/wiki/CCI:-Play-Sound)
 
-* [CCI: Tile Toggle]
+* [CCI: Tile Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Tile-Toggle)
 
-* [CCI: To Scene]
+* [CCI: To Scene](https://github.com/cragstone/Pendragon/wiki/CCI:-To-Scene)
 
 When setting up regions it is often useful to have some extra tiles set up - for example a red eye tile and a green eye tile plus say the picture of a statue. Set a behaviour on the red eye tile to make the statue tile invisible (hidden) to everyone, and the green eye tile makes it visible (shown) to everyone. The statue can then have its own behaviour to open a journal document to explain it to the players.
