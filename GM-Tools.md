@@ -59,3 +59,6 @@ These two options increase/decrease the Game Year by one. This will update the y
 When clicked you will get a dialog box where you can enter the game year, rather than having to click the increase/decrease buttons.
 
 Restarting the game (including F5) will turn off the phases. If Winter Phase was active and you restart the game it will be turned off but the Game Year will not be advanced. You can always correct the year manually via the GM tools.
+
+<img width="516" height="633" alt="image" src="https://github.com/user-attachments/assets/65a6f1ae-c1bc-4345-a8bd-a4ea61f2016c" />
+
