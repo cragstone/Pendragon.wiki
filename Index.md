@@ -1,4 +1,5 @@
 * [Archetype (Item)](https://github.com/cragstone/Pendragon/wiki/Archetype)
+* [Armor (Item)]()
 * [Background Character (Item)](https://github.com/cragstone/Pendragon/wiki/Background-Character)
 * [Barony (Actor)](https://github.com/cragstone/Pendragon/wiki/Barony)
 * [Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-6th-Edition-Base-Content-Module)
