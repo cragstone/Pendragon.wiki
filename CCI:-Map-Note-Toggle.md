@@ -1,4 +1,4 @@
-This option is aimed at letting you toggle a map note and associated documents on/off
+This option is aimed at letting you show/hide map snote and associated documents to the players and/or GM
 
 **Name**: Give the behaviour a name so you know what it's doing (e.g. Show Cave Map Pin)
 
@@ -14,4 +14,4 @@ This option is aimed at letting you toggle a map note and associated documents o
 
 **Show Permission**: Select the permission level you want granted to all players when this map note/document is shown. You may want Observer permissions granted when showing the note
 
-* Hide Permission: Select the permission level you want granted to all players when this map note/document is hidden. You want "None" when hiding the note.
+**Hide Permission**: Select the permission level you want granted to all players when this map note/document is hidden. You want "None" when hiding the note.
