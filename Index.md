@@ -1,8 +1,8 @@
 * [Background Character (Item)](https://github.com/cragstone/Pendragon/wiki/Background-Character)
 * [Barony (Actor)](https://github.com/cragstone/Pendragon/wiki/Barony)
 * [Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-6th-Edition-Base-Content-Module)
-* [Base Content Module Activation](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
-* [Chaosium Canvas Interface]
+  * [Base Content Module Activation](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
+* [Chaosium Canvas Interface](https://github.com/cragstone/Pendragon/wiki/Chaosium-Canvas-Interface-(CCI))
   * [CCI: Drawing Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Drawing-Toggle)
 * [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
   * [Character Sheet V1 - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Header-section)
