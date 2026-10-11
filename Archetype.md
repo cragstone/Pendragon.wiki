@@ -39,3 +39,6 @@ This will display any active effects associated with the Archetype - this will b
 
 ## GM Tab
 A space for the GM to add notes that the players won't see
+
+### Help Icon
+At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
