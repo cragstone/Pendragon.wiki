@@ -63,3 +63,4 @@
 * [Skill (Item)](https://github.com/cragstone/Pendragon/wiki/Skill)
 * [Squire (Item)](https://github.com/cragstone/Pendragon/wiki/Squire)
 * [Trait (Item)](https://github.com/cragstone/Pendragon/wiki/Trait)
+* [Weapon (Item)](https://github.com/cragstone/Pendragon/wiki/Weapon)
