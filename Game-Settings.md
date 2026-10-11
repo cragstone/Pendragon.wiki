@@ -1,7 +1,25 @@
-There are a number of Pendragon Game Settings available
+There are a number of Pendragon Game Settings available:
 
-# Combat/Damage Options
-* Track Wounds.  Defaults to "Checked".  When checked you track individual wounds and the system calculates Current HP, Aggravation and Deterioration Damage for you.  When "Unchecked" you won't record individual  wounds but can enter the Current HP, Aggravation and Deterioration Damage.  In either case Natural Healing will still work and update the current HP (in the case of Tracking Wounds the wounds will be adjusted which in turn changes the Current HP but if not Tracking Wounds then the Current HP are adjusted directly)
+
+<img width="776" height="571" alt="image" src="https://github.com/user-attachments/assets/752ccef3-1b82-4335-8526-ff34acd8e54b" />
+
+## Combat/Damage Options
+### Track Wounds  
+Defaults to "Checked".  When checked you track individual wounds and the system calculates Current HP, Aggravation and Deterioration Damage for you.  When "Unchecked" you won't record individual  wounds but can enter the Current HP, Aggravation and Deterioration Damage.  In either case Natural Healing will still work and update the current HP (in the case of Tracking Wounds the wounds will be adjusted which in turn changes the Current HP but if not Tracking Wounds then the Current HP are adjusted directly)
+
+## Character Options
+### Manual Glory 
+Default is "Unchecked".  When activated this setting will add a permanent line at the top of the History/Events table where you can manually enter a Glory Adjustment. The score is persistent so you don't enter +10, or -20 - just the current total adjustment. This is aimed at GMs who don't want to have history items for each award.
+
+### Child Mortality 
+Default is "Checked".  This determines whether child survival rolls and childbirth tragedies are allowed (ticked) or ignored (unticked).
+
+### Character token default vision
+Default is "Checked".  This determines whether newly created characters have Token Vision set to off or on. Tick the box to turn it on by default for new characters.
+
+### Allow relationships
+Default is "Unchecked".  When Checked this allows the GM to drag and drop and actors on to the character sheet and create a relationship between the two actors.
+
 
 # XP Check Options
 * Automate XP - default is "Unchecked".  If this option is turned on then any skill, trait or passion will get an XP check added whenever a Critical, Success or Fumble is rolled. Traits that are fumbled award the XP check to the opposing trait. When using a weapon the XP check is applied to the relevant skill. You can still manually check and uncheck the XP boxes on individual skills etc.  An Inquiry Roll, Dodge or Evade combat action will not automatically add an XP check.
@@ -19,10 +37,7 @@ There are a number of Pendragon Game Settings available
 * Show help icon - default is "Checked". When checked you will see a help icon (question mark in an orange circle) at various places which will link you to the relevant page in this wiki.  Unchecking this option which hide the icons.  This is set separately by the person playing the game and can be different for each player.
 
 # Other Settings
-* Manual Glory - default is "Unchecked".  When activated this setting will add a permanent line at the top of the History/Events table where you can manually enter a Glory Adjustment. The score is persistent so you don't add +10, or -20 - just the current total adjustment. This is aimed at GMs who don't want to have history items for each award.
-* Child Mortality - default is "Checked".  This determines whether child survival rolls and childbirth tragedies are allowed (ticked) or ignored (unticked).
-* Character token default vision - default is "Checked".  This determines whether newly created characters have Token Vision set to off or on. Tick the box to turn it on by default for new characters.
-* Allow relationships - default is "Unchecked".  When Checked this allows the GM to drag and drop and actor on to the character sheet and create a relationship between the two actors.
+
 * Show Players Party Details - default is "Checked".  The Party Actor type allows several characters to be added allowing for an easy view of the party.  For each character you will see their character image, a HP Bar showing how healthy they are along with the current and max HP values, and a list of Traits, Passions and Skills with a score of 16+.  This option when ticked (the default) allows players to see all of the above. When unticked they will still see the character image and HP bar but not the HP values or the list of Traits, Passions and Skills.
 * When Creating NPCs - When you drop an NPC on to the canvas that has rollable stats, skills, passions or traits you can chose to either Roll the Stats or Ignore them.  This setting lets you set a default option:
   * Ask - you will always be asked if there are rollable stats
