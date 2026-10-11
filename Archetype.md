@@ -29,8 +29,10 @@ There are two things to enter here:
 **Start with one trait at 16 **- tick this box if the archetype starts the character with one trait at 16 if using the constructed method.  It has no impact if using the random method
 **Traits** - drag and drop any traits that having starting values that are determined by the Archetype (e.g. Valorous for a Knight).  You will get a dialog box asking for starting values if using the constructed and random methods.
 
+<img width="585" height="196" alt="image" src="https://github.com/user-attachments/assets/7a3a6b30-7a41-40f1-ac3e-5519a1bb9804" />
+
 ## Description
-You can add notes about the Improvement here
+You can add notes about the Archetype here
 
 ## Effects
 This will display any active effects associated with the Archetype - this will be transferred to the character.
