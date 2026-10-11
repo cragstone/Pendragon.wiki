@@ -59,3 +59,4 @@
 * [Passion (Item)](https://github.com/cragstone/Pendragon/wiki/Passion)
 * [Pendragon IDs](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs)
 * [Relationship (Item)](https://github.com/cragstone/Pendragon/wiki/Relationship)
+* [Religion (Item)](https://github.com/cragstone/Pendragon/wiki/Religion)
