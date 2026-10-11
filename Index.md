@@ -45,6 +45,7 @@
 * [Culture (Item)](https://github.com/cragstone/Pendragon/wiki/Culture)
 * [Estate Improvements (Item)](https://github.com/cragstone/Pendragon/wiki/Estate-Improvements)
 * [Game Settings](https://github.com/cragstone/Pendragon/wiki/Game-Settings)
+* [Gear (Item)](https://github.com/cragstone/Pendragon/wiki/Gear)
 * [GM Tools](https://github.com/cragstone/Pendragon/wiki/GM-Tools)
 * [Getting Started](https://github.com/cragstone/Pendragon/wiki/Getting-Started)
 * [Manor (Actor)](https://github.com/cragstone/Pendragon/wiki/Manor)
