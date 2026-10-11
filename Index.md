@@ -61,3 +61,4 @@
 * [Relationship (Item)](https://github.com/cragstone/Pendragon/wiki/Relationship)
 * [Religion (Item)](https://github.com/cragstone/Pendragon/wiki/Religion)
 * [Skill (Item)](https://github.com/cragstone/Pendragon/wiki/Skill)
+* [Squire (Item)](https://github.com/cragstone/Pendragon/wiki/Squire)
