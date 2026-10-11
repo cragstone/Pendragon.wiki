@@ -10,7 +10,7 @@ The current options are:
 
 * [CCI: Drawing Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Drawing-Toggle)
 
-CCI: Light Toggle
+* [CCI: Light Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Light-Toggle)
 
 CCI: Map Note Toggle
 
