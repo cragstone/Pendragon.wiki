@@ -4,6 +4,7 @@
   * [Base Content Module Activation](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
 * [Chaosium Canvas Interface](https://github.com/cragstone/Pendragon/wiki/Chaosium-Canvas-Interface-(CCI))
   * [CCI: Drawing Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Drawing-Toggle)
+  * [CCI: Light Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Light-Toggle)
 * [Character Sheet V1](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-V1)
   * [Character Sheet V1 - Header Section](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Header-section)
   * [Character Sheet V1 - Combat Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Combat-Tab)
