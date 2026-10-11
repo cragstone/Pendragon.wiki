@@ -1,6 +1,6 @@
 This tab is only visible when the GM turns on the Winter Phase or Development Phase, or the GM triggers Winter Phase for the specific character from the header buttons (see image below)
 
-<img width="966" height="295" alt="image" src="https://github.com/user-attachments/assets/e556326c-6972-4020-a78d-8970686ad80e" />
+<img width="980" height="304" alt="image" src="https://github.com/user-attachments/assets/01e91ff3-28f2-4a88-8c90-02682fc328f0" />
 
 See the [Winter Phase] for more detailed information on this process.
 
