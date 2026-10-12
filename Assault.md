@@ -31,6 +31,7 @@ At the top right of the tab you will see an orange "help" icon that will open th
 ## Assault Tab
 
 This is the first turn in the assault - The Assault Turn
+
 <img width="394" height="161" alt="image" src="https://github.com/user-attachments/assets/bc1d6f2f-e7de-4b3e-b3e1-4a00f04bfd49" />
 
 **Assault Foes Table** Drag and drop a Roll Table on to the sheet.  You cna only have one Roll Table on the sheet.  The Roll Table should have the relevant information in the Description section of each result.
@@ -42,6 +43,7 @@ e.g. Attack: Crossbow, Skill Value: 10, Damage: 1D6+10
 ## The Walls
 
 This is the second turn in the assault - Taking the Walls
+
 <img width="384" height="280" alt="image" src="https://github.com/user-attachments/assets/9d2e711a-4c78-413e-a526-58da941cfc26" />
 
 **Wins** - record how many encounter wins are achieved
