@@ -15,7 +15,7 @@ The data is spread across the header section and founr tabs (one for each Turn i
 
 **swords** - click the sword icon to add all tokens on the canvas to a combat
 
-**scroll* - click on the scroll icon to show/hide the Notes sheet - a space to record notes about the event
+**scroll** - click on the scroll icon to show/hide the Notes sheet - a space to record notes about the event
 
 **Defensive Value** - enter the DV of the defensive ring being assaulted
 
