@@ -3,9 +3,9 @@ A Culture provides a bonus to a character's stats and some starting skills.  The
 ## Attributes Tab
 The first part list the Pendragon characteristics for this culture and any cultural bonus.  The bonus will be applied to the stat and the cutlural maximum for the character.
 
-The second part lists skills that the relevant Culture gets a bonus to. Drag skills to the Culture and it will be added to the "Skills section"
+The second part lists skills that the relevant Culture gets a bonus to. Drag skills to the Culture and it will be added to the "Skills section".  Items can be deleted by clicking the "trash can" icon.
 
-Items can be deleted by clicking the "trash can" icon.
+The third section allows you to drop a Religion Rollable Table on to the Culture.  This table is used during Character Creation to determine the Starting Religion.  The table should contain the embedded Religion documents.  Click on the eye icon to view the table or double click the delete icon to remove it.
 
 ## Description
 You can add notes about the Culture here
@@ -19,4 +19,4 @@ A space for the GM to add notes that the players won't see
 ### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
 
-<img width="552" height="502" alt="image" src="https://github.com/user-attachments/assets/3157e135-d616-4880-b8cf-efc3fcbbe047" />
+<img width="556" height="600" alt="image" src="https://github.com/user-attachments/assets/152ad8f3-b660-430d-adda-f2d906cbf1fb" />
