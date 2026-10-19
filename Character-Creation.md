@@ -2,9 +2,9 @@ This page assumes you are in the V1 Character Sheet view.  Some elements of Char
 
 There are three ways to create a character which you can for the most part, mix and match from.
 
-* Manual Method
+* [Manual Method](https://github.com/cragstone/Pendragon/wiki/Character-Creation-(Manual))
 
-* Semi Automated
+* [Semi Automated](https://github.com/cragstone/Pendragon/wiki/Character-Creation-(Semi-Automated))
 
 * Character Creation Wizard
 
