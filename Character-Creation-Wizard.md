@@ -12,7 +12,7 @@ Once you have all the items and tables either by setting them up or from the rel
 
 * Ask the GM to create a new actor in Foundry and choose 'Character' as the type and assign ownership to you
 
-* You should see a new tab on the character sheet called "Create". The tab lists the steps and it's recommended that you follow them in order.
+* You should see a new tab on the character sheet called [Create](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Create-Tab). The tab lists the steps and it's recommended that you follow them in order.
 
 * For each step you will see the step name, a number of icons and a note
 
