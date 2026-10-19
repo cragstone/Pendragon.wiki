@@ -7,6 +7,8 @@ If only one Culture exists then this will automatically be applied and you won't
 
 <img width="394" height="240" alt="image" src="https://github.com/user-attachments/assets/8d0d5a87-a89b-48e7-88c0-0ff37f001987" />
 
+Once added you can view the Culture from the [Bio tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Bio-Tab) of the character sheet.
+
 ### GM Setup
 The GM will either have to have modules with at least one Culture set up or create their own (they will need [PIDs](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs) for the system to recognise them).
 
