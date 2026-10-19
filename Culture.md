@@ -5,7 +5,7 @@ The first part list the Pendragon characteristics for this culture and any cultu
 
 The second part lists skills that the relevant Culture gets a bonus to. Drag skills to the Culture and it will be added to the "Skills section".  Items can be deleted by clicking the "trash can" icon.
 
-The third section allows you to drop a Religion Rollable Table on to the Culture.  This table is used during Character Creation to determine the Starting Religion.  The table should contain the embedded Religion documents.  Click on the eye icon to view the table or double click the delete icon to remove it.
+The third section allows you to drop a [Religion Rollable Table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table-(Starting-Religion)) on to the Culture.  This table is used during Character Creation to determine the Starting Religion.  The table should contain the embedded Religion documents.  Click on the eye icon to view the table or double click the delete icon to remove it.
 
 ## Description
 You can add notes about the Culture here
