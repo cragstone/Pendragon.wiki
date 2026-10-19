@@ -28,6 +28,9 @@ The "Become A" step may not show any icons - this means your character doesn't m
 
 The extra icon of the Creation Method, Starting Class and Parent Passions steps are just a warning (details in tooltip) that resetting this step will reset some others steps.
 
+### Help Icon
+At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
+
 The individual steps are set out below - click the links to see the details of each step.
 * Creation Method
 * Archetype
@@ -52,6 +55,4 @@ The individual steps are set out below - click the links to see the details of e
 * Luck Benefit
 * Create Family
 
-
 <img width="909" height="583" alt="image" src="https://github.com/user-attachments/assets/d69b1390-c512-4f05-9266-97886a58072e" />
-
