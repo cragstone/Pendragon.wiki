@@ -13,5 +13,3 @@ Whilst some equipment and bonuses are added you may need to review these and mak
 You will also have to add History events.
 
 As with the [Manual](https://github.com/cragstone/Pendragon/wiki/Character-Creation-(Manual)) creation method use the steps listed on the [Create](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Create-Tab) tab of the character sheet as a reminder of what you need to do, even if you don't use the functionality.
-
-Return to [homepage](https://github.com/cragstone/Pendragon/wiki)
