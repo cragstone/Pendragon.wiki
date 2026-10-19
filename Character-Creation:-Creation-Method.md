@@ -1,3 +1,5 @@
+### Player Actions
+
 The first step in the wizard is to choose the "Random" or "Constructed" option. They both do what their name suggests
 
 Random means you roll for things like some starting values or religion
@@ -12,5 +14,7 @@ Please note that resetting this step will also reset the Archetype Religion, Cha
 
 <img width="492" height="206" alt="image" src="https://github.com/user-attachments/assets/0729cd93-0acf-4977-a633-b6332c562974" />
 
+### GM Setup
+There is nothing the GM needs to set up for this step
 
 Return to the [Character Creation Wizard](https://github.com/cragstone/Pendragon/wiki/Character-Creation-Wizard) page.
