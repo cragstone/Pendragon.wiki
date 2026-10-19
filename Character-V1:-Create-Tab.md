@@ -1,8 +1,8 @@
-This tab is only visible when the GM turns on the Character Creation Phase.
+This tab is only visible when the GM turns on the [Character Creation Phase](https://github.com/cragstone/Pendragon/wiki/GM-Tools#character-creation).
 
-[<img width="889" height="453" alt="image" src="https://github.com/user-attachments/assets/85214e37-9923-43fd-9bac-da4545db42b1" />](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Create-Tab)
+<img width="905" height="581" alt="image" src="https://github.com/user-attachments/assets/05d2704a-716d-4dab-9bd3-a40c57dad51d" />
 
-See the [Character Creation] for more information on this.
+See the [Character Creation](https://github.com/cragstone/Pendragon/wiki/Character-Creation-Wizard) for more information on this.
 
 ### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
