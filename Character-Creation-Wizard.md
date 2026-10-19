@@ -22,10 +22,36 @@ Once you have all the items and tables either by setting them up or from the rel
 
 * The reset icon (a broom) will be black if you have completed the step, or grey if it's not yet been completed. You can double click the black broom icon to reset the step
 
-Notes - there are some notes shown indicating if a step is optional, or to show the result of the step.
+* Notes - there are some notes shown indicating if a step is optional, or to show the result of the step.
 
-The Knighthood step may not show any icons - this means your character doesn't meet the requirements of being knighted (yet).
+The "Become A" step may not show any icons - this means your character doesn't meet the requirements of your Archetype (yet).
 
-The extra icon of the Creation Method step is just a warning (details in tooltip) that resetting this step will reset some others.
+The extra icon of the Creation Method, Starting Class and Parent Passions steps are just a warning (details in tooltip) that resetting this step will reset some others steps.
 
-The individual steps are set out in the following pages
+The individual steps are set out below - click the links to see the details of each step.
+* Creation Method
+* Archetype
+* Culture
+* Homeland
+* Character Name
+* Character Gender
+* Religion
+* Liege Lord
+* Residence
+* Characteristics
+* Traits
+* Starting Class & Passions
+* Parent Passion
+* Family Characteristic
+* Personal Skill Points
+* Training & Practice
+* Become a
+* Parents
+* Heir
+* Starting Equipment
+* Luck Benefit
+* Create Family
+
+
+<img width="909" height="583" alt="image" src="https://github.com/user-attachments/assets/d69b1390-c512-4f05-9266-97886a58072e" />
+
