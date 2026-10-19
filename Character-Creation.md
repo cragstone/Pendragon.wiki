@@ -6,7 +6,7 @@ There are three ways to create a character which you can for the most part, mix 
 
 * [Semi Automated](https://github.com/cragstone/Pendragon/wiki/Character-Creation-(Semi-Automated))
 
-* Character Creation Wizard
+* [Character Creation Wizard](https://github.com/cragstone/Pendragon/wiki/Character-Creation-Wizard)
 
 
 Whilst in [Creation Mode](https://github.com/cragstone/Pendragon/wiki/GM-Tools#character-creation) your [Traits](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Traits-Tab), [Passions](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Passions-Tab) and [Skills](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Skills-Tab) tabs will show a list of the various items with the base and other scores which you can edit.
