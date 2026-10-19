@@ -1,7 +1,7 @@
-### Player Actions
-An Archetype is the essence of your character.  Are you a Knight (covered in the **Pendragon** _Core Rulebook_), a Lady (from _The Nobles Handbook_), perhaps something else from future modules or something your GM has created.  The Arcehtype determines the outline of your characteristics, your base skill scores, the class you can become and what Trait bonuses you get.  It also includes an Ideal which in turn determines whether you qualify as a Knight, Lady etc
+An [Archetype]((https://github.com/cragstone/Pendragon/wiki/Archetype) ) is the essence of your character.  Are you a Knight (covered in the **Pendragon** _Core Rulebook_), a Lady (from _The Nobles Handbook_), perhaps something else from future modules or something your GM has created.  The Arcehtype determines the outline of your characteristics, your base skill scores, the class you can become and what Trait bonuses you get.  It also includes an Ideal which in turn determines whether you qualify as a Knight, Lady etc
 
-Clicking on this box will present the player with a list of [Archetypes](https://github.com/cragstone/Pendragon/wiki/Archetype) that exist either in the game world or compendia.  You always choose which Archetype you want even if the Random creation method has been chose.
+### Player Actions
+Clicking on this box will present the player with a list of Archetypes that exist either in the game world or compendia.  You always choose which Archetype you want even if the Random creation method has been chose.
 
 If only one Archetype exists then this will automatically be applied and you won't see the dialog box.
 
