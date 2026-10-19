@@ -32,7 +32,7 @@ The extra icon of the Creation Method, Starting Class and Parent Passions steps 
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
 
 The individual steps are set out below - click the links to see the details of each step.
-* Creation Method
+* [Creation Method](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Creation-Method)
 * Archetype
 * Culture
 * Homeland
