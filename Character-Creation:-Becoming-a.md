@@ -10,6 +10,7 @@ Click on the activate icon will, if you meet the requirements, will open a dialo
 Click **Yes** or **No** depending on whether you want to progress.
 
 If you do progress and the Ideal is Knight (based on the PID being 'i.ideal.knight') you will be asked for your Lord's Glory at the point you progress.  A proportion is added to the character's Glory.
+
 <img width="394" height="182" alt="image" src="https://github.com/user-attachments/assets/e7ba84c3-727c-4887-8a50-0812d98fcba1" />
 
 You will also make the Leap and the result will be shown as a Chat card.
