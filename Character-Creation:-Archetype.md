@@ -7,6 +7,8 @@ If only one Archetype exists then this will automatically be applied and you won
 
 <img width="392" height="237" alt="image" src="https://github.com/user-attachments/assets/35e6d8a6-29e4-4131-b36b-76b8a828570f" />
 
+Depending on the creation method and the Trait bonuses from the Archetype you may either see dice rolled and a chat message showing the starting trait bonuses (Random method) or be presented with dialog box to choose starting bonus traits (Constructed method).
+
 Once added you can view the Archetype from the [Bio tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Bio-Tab) of the character sheet.
 
 ### GM Setup
