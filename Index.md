@@ -67,6 +67,7 @@
 * [Religion (Item)](https://github.com/cragstone/Pendragon/wiki/Religion)
 * [Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Rollable-Tables)
   * [Religion Rollable Table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table-(Starting-Religion))
+  * [Family Characteristic Rollable Table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table:-Family-Characteristic)
 * [Skill (Item)](https://github.com/cragstone/Pendragon/wiki/Skill)
 * [Squire (Item)](https://github.com/cragstone/Pendragon/wiki/Squire)
 * [Trait (Item)](https://github.com/cragstone/Pendragon/wiki/Trait)
