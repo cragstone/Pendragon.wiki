@@ -38,7 +38,7 @@ The individual steps are set out below - click the links to see the details of e
 * [Homeland](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Homeland)
 * [Character Name](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Character-Name)
 * [Character Gender](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Character-Gender)
-* Religion
+* [Religion](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Religion)
 * Liege Lord
 * Residence
 * Characteristics
