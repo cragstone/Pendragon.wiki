@@ -2,3 +2,4 @@ Pendragon uses a number of Rollable Tables during Character Creation.  The table
 
 * [Starting Religion Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Rollable-Table-(Starting-Religion))
 * [Family Characteristic Rollable Table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table:-Family-Characteristic)
+* [Heroic Events Rollable Table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table:-Heroic-Events)
