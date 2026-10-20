@@ -1,7 +1,6 @@
 There are a number of Pendragon Game Settings available:
 
-
-<img width="776" height="571" alt="image" src="https://github.com/user-attachments/assets/752ccef3-1b82-4335-8526-ff34acd8e54b" />
+<img width="773" height="671" alt="image" src="https://github.com/user-attachments/assets/d81c2f1e-e352-4559-aa4f-489acd3e8300" />
 
 ## Combat/Damage Options
 ### Track Wounds  
@@ -22,6 +21,13 @@ Default is "Unchecked".  When Checked this allows the GM to drag and drop and ac
 
 ### Age Youth Ends
 Characters classified as Youth have their stats automatically reduced and Chaste/Lustful trait hidden.  The default age where these adjustments end is 13, but you can alter this.  If you want to turn this effect off set the value to zero.
+
+## Family Options
+### Random Names
+Default is checked - this will assign randomly rolled names  to family members, using the gender where possible to determine the rolls.  You will need to set up Male and Female Name tables.
+
+### Create Cousins
+When ticked an individual family member item will be created for each cousin, if unticked then they will all be lumped in to one item for the paternal family side and one for the maternal side.
 
 ## XP Check Options
 ### Automate XP
