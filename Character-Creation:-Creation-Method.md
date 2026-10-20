@@ -2,9 +2,9 @@
 
 The first step in the wizard is to choose the "Random" or "Constructed" option. They both do what their name suggests
 
-Random means you roll for things like some starting values or religion
+**Random** means you roll for things like some starting values or religion
 
-Constructed means you get to pick more things
+**Constructed** means you get to pick more things
 
 That doesn't mean everything is rolled or selected, there are always some instance where there is no choice.
 
