@@ -40,7 +40,7 @@ The individual steps are set out below - click the links to see the details of e
 * [Character Gender](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Character-Gender)
 * [Religion](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Religion)
 * [Liege Lord](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Leige-Lord)
-* Residence
+* [Residence](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Residence)
 * Characteristics
 * Traits
 * Starting Class & Passions
