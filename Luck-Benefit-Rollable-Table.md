@@ -6,4 +6,4 @@ The table is then added to the appropriate [Ideal](https://github.com/cragstone/
 
 The table requires a [PID](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs) but it does not need to have a specific name
 
-<img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/adc95a5b-20e2-4e47-af0c-0cebd1d4d628" />
+<img width="718" height="1065" alt="image" src="https://github.com/user-attachments/assets/c2b8228a-0cff-40f2-bddc-8a743fb7d462" />
