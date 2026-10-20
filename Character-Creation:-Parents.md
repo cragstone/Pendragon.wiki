@@ -13,7 +13,7 @@ Click on the activate icon and you will be given a dialog box where you enter de
 
 For parents who are Knights there will be a starting Glory roll and a chat message produced
 
-Family History events will also be randomly created and added to the character
+Family History (Heroic) events will also be randomly created for the parents and added to the character sheet.
 
 <img width="800" height="256" alt="image" src="https://github.com/user-attachments/assets/48060a9c-199d-4961-9a13-ed606f4d6426" />
 
