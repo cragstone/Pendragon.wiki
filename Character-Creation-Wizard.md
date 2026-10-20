@@ -35,7 +35,7 @@ The individual steps are set out below - click the links to see the details of e
 * [Creation Method](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Creation-Method)
 * [Archetype](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Archetype)
 * [Culture](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Culture)
-* Homeland
+* [Homeland](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Homeland)
 * Character Name
 * Character Gender
 * Religion
