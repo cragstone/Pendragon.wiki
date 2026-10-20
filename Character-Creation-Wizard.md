@@ -49,7 +49,7 @@ The individual steps are set out below - click the links to see the details of e
 * [Personal Skill Points](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Personal-Skill-Points)
 * [Training & Practice](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Training-&-Practice)
 * [Become a...](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Becoming-a)
-* Parents
+* [Parents](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Parents)
 * Heir
 * Starting Equipment
 * Luck Benefit
