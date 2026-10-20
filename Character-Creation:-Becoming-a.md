@@ -1,26 +1,28 @@
 The title for this section will be updated after adding an Archetype to include the archetype name (e.g. Becoming a Knight).
 
-Your character has finished their initial set up. You now choose the age of the character (which will set the year the character was born for you). Consider the requirements of the Archetype Ideal when spending points.
+The step on the Create Tab will tell you if you are not ready to progress.  A tooltip on the notes section will show the requirements of the Ideal and which you have passed or failed.  You can view the Ideal on the [Ideals](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Ideals-Tab) tab of the character sheet.
 
-Player Actions
-Clicking on the activate icon will open up a dialog box asking you to enter the character's age. This minimum score is 14.
+### Player Actions
+Click on the activate icon will, if you meet the requirements, will open a dialog box asking if you want to progress.
 
-For each year the character is aged above 14 you get one year's experience. There is no upper limit set but if you want to be older than 21 it is suggested you check this with your GM.
+<img width="498" height="210" alt="image" src="https://github.com/user-attachments/assets/6492195e-7d31-4381-9511-1f0aaf32a334" />
 
-image
-Next for each year of training you will be presented with a dialog box asking you what you want to improve for this year. You can make different selections each year
+Click **Yes** or **No** depending on whether you want to progress.
 
-Skills
-Traits
-Passions
-Characteristics
-image
-Skills: You will now get a dialog box asking listing your skills and allowing you to spend 5 points on improving skills, up to a maximum value of 15. You can only improve skills that are already above zero. Traits: You will get a dialog box allowing you to improve a Trait or Opposed Trait by 1 point Passions: Again, another dialog box will appear letting you improve a passion by 1 point. You can only improve passions that are already above zero. Characteristic: You will get a dialog box letting you improve a Characteristic by 1 point, upto the cultural maximum.
+If you do progress and the Ideal is Knight (based on the PID being 'i.ideal.knight') you will be asked for your Lord's Glory at the point you progress.  A proportion is added to the character's Glory.
+<img width="394" height="182" alt="image" src="https://github.com/user-attachments/assets/e7ba84c3-727c-4887-8a50-0812d98fcba1" />
 
-image
-Cycle through and select the relevant improvement for each year of training.
+You will also make the Leap and the result will be shown as a Chat card.
 
-GM Setup
-Ensure the Game Year is currently set the year you want to start playing in.
+Finally you will asked to select a new Class (progressing for example from Squire to House or Mercenary Knight).  This will replace the current Class.  If there is only one option then the dialog box will not be shown and the change made automatically.  The list of options is drawn from the Archetype where the class is not a starting class.
+
+<img width="396" height="241" alt="image" src="https://github.com/user-attachments/assets/b3e6cdcb-c638-4e20-8d36-fb986168cfca" />
+
+Appropriate [History](https://github.com/cragstone/Pendragon/wiki/History) items will be added to the character and are visible on the [History Tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-History-Tab).
+
+<img width="795" height="131" alt="image" src="https://github.com/user-attachments/assets/f6aefb4e-b371-450f-b45b-6a524b8fde63" />
+
+### GM Setup
+The relevant [Ideal](https://github.com/cragstone/Pendragon/wiki/Ideal) will need to have been set up and added to the Archetype.
 
 Return to the [Character Creation Wizard](https://github.com/cragstone/Pendragon/wiki/Character-Creation-Wizard) page.
