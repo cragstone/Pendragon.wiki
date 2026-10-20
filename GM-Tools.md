@@ -34,7 +34,7 @@ It will however reset the training status and will allow characters to improve s
 See [Winter Phase] for more details of how to advance your character.
 
 ## Character Creation
-Toggling this on activates the character generation wizard. You can see more detail about this in [Character Creation]
+Toggling this on activates the character generation wizard. You can see more detail about this in [Character Creation](https://github.com/cragstone/Pendragon/wiki/Character-Creation)
 
 ## GM Roll
 This tool allows the GM to make a roll without having an actor. You'll be asked to:
