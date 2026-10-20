@@ -1,7 +1,7 @@
 A [Culture](https://github.com/cragstone/Pendragon/wiki/Culture) defines your background - are you Cymric Knight (covered in the Pendragon Core Rulebook), a Cymric Lady (from The Nobles Handbook) or perhaps from France of even further afield.  Your culture will determine some starting skill bonuses and your options/chances for your Religion.
 
 ### Player Actions
-Clicking on this box will present the player with a list of Cultures that exist either in the game world or compendia. You always choose which Culture you want even if the Random creation method has been chose.
+Clicking on the activate icon will present the player with a list of Cultures that exist either in the game world or compendia. You always choose which Culture you want even if the Random creation method has been chose.
 
 If only one Culture exists then this will automatically be applied and you won't see the dialog box.
 
