@@ -10,6 +10,6 @@ If only one Culture exists then this will automatically be applied and you won't
 Once added you can view the Culture from the [Bio tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Bio-Tab) of the character sheet.
 
 ### GM Setup
-The GM will either have to have modules with at least one Culture set up or create their own (they will need [PIDs](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs) for the system to recognise them).
+The GM will either have to have modules with at least one Culture set up or create their own (they will need [PIDs](https://github.com/cragstone/Pendragon/wiki/Pendragon-IDs) for the system to recognise them).  The Culture will need to include a [Starting Religion table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table-(Starting-Religion)).
 
 Return to the [Character Creation Wizard](https://github.com/cragstone/Pendragon/wiki/Character-Creation-Wizard) page.
