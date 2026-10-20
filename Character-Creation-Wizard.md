@@ -48,7 +48,7 @@ The individual steps are set out below - click the links to see the details of e
 * [Family Characteristic](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Family-Characteristic)
 * [Personal Skill Points](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Personal-Skill-Points)
 * [Training & Practice](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Training-&-Practice)
-* Become a
+* [Become a...](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Becoming-a)
 * Parents
 * Heir
 * Starting Equipment
