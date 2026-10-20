@@ -11,6 +11,8 @@ If you chose a passion you will then be asked to enter your parents passion scor
 
 <img width="394" height="180" alt="image" src="https://github.com/user-attachments/assets/ad106a1e-0667-4ecd-a7ae-7cb2d27f2d6f" />
 
+You will then go back to the earleir dialog box to choose another Passion or select None/No More to end the step.
+
 ### GM Setup
 None
 
