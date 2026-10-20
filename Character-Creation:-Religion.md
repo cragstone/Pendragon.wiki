@@ -1,7 +1,7 @@
 A [Religion](https://github.com/cragstone/Pendragon/wiki/Religion) defines your character's spiritual upbringing.  A character's Religion determines their Religious skill, and what Traits are important to them, resulting in a bonus.
 
 ### Player Actions
-Clicking on this icon will do one of two things depending on the Character Creation method chosen earlier
+Clicking on the activate icon will do one of two things depending on the Character Creation method chosen earlier
 
 **Random Method**: A dice will be rolled against the starting religion table from the Character's Culture.  A chat message will show the result.
 
