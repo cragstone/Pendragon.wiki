@@ -1,5 +1,7 @@
 These are your character's statistics.  The detailed breakdown of the stats will be shown on the [Stats tab](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Stats-Tab), with the total value shown on the Character sheet [header section](https://github.com/cragstone/Pendragon/wiki/Character-V1:-Header-section).
 
+Once the characteristics are generated the skill base scores will also be updated.
+
 ### Player Actions
 Clicking on the activate icon will do one of two things depending on the Creation method chosen earlier.
 
