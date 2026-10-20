@@ -4,4 +4,4 @@ They should have the PIDs "rt..male-names" and "rt..female-names" respectively. 
 
 The tables should hold the name in the "Name" field for each result.
 
-<img width="1428" height="650" alt="image" src="https://github.com/user-attachments/assets/c6dbd980-5554-417b-a243-d2acc90f539d" />
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/c6dbd980-5554-417b-a243-d2acc90f539d" />
