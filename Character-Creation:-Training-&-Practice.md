@@ -20,7 +20,7 @@ Next for each year of training you will be presented with a dialog box asking yo
 **Passions**: Again, another dialog box will appear letting you improve a passion by 1 point.  You can only improve passions that are already above zero.
 **Characteristic**: You will get a dialog box letting you improve a Characteristic by 1 point, upto a maximum of 15
 
-<img width="2069" height="829" alt="image" src="https://github.com/user-attachments/assets/eee7cafa-1afd-46af-a1f9-65180c9fd7ea" />
+<img width="830"  alt="image" src="https://github.com/user-attachments/assets/eee7cafa-1afd-46af-a1f9-65180c9fd7ea" />
 
 Cycle through and select the relevant improvement for each year of training.
 
