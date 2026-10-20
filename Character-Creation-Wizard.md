@@ -45,7 +45,7 @@ The individual steps are set out below - click the links to see the details of e
 * [Traits](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Traits)
 * [Starting Class & Passions](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Starting-Class-&-Passions)
 * [Parent Passion](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Parent-Passion)
-* Family Characteristic
+* [Family Characteristic](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Family-Characteristic)
 * Personal Skill Points
 * Training & Practice
 * Become a
