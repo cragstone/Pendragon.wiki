@@ -7,6 +7,8 @@ The second part lists skills that the relevant Culture gets a bonus to. Drag ski
 
 The third section allows you to drop a [Religion Rollable Table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table-(Starting-Religion)) on to the Culture.  This table is used during Character Creation to determine the Starting Religion.  The table should contain the embedded [Religion](https://github.com/cragstone/Pendragon/wiki/Religion) item documents.  Click on the eye icon to view the table or double click the delete icon to remove it.
 
+The last two sections let you drag and drop male and female names tables.  The tables should be [Random Name Tables](https://github.com/cragstone/Pendragon/wiki/Random-Name-Rollable-Tables). These are used to generate random names.  Click on the eye icon to view the table or double click the delete icon to remove it.
+
 ## Description
 You can add notes about the Culture here
 
@@ -19,4 +21,4 @@ A space for the GM to add notes that the players won't see
 ### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
 
-<img width="556" height="600" alt="image" src="https://github.com/user-attachments/assets/152ad8f3-b660-430d-adda-f2d906cbf1fb" />
+<img width="547" height="741" alt="image" src="https://github.com/user-attachments/assets/5ad67861-c2ce-4701-8ce8-0c5feebabf4d" />
