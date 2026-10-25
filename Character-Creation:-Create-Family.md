@@ -5,7 +5,7 @@ Click on the activate icon to create random family members in line with the **Pe
 
 A chat card will show the results of the rolls.
 
-There are some [Game Setting](https://github.com/cragstone/Pendragon/wiki/Game-Settings#family-options) options that the GM can set to decide if you want to use random names and if you want to create individual records for each cousin.
+There are some [Game Setting](https://github.com/cragstone/Pendragon/wiki/Game-Settings#family-options) options that the GM can set to decide if you want to use random names and if you want to create individual records for each cousin.  Random names will be based on the character's Culture where possible.
 
 You can edit the family members on the House tab after they have been created.
 
