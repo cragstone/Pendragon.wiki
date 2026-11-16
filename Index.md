@@ -49,8 +49,8 @@
   * [Character Sheet V2 - Traits Tab](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Traits-Tab)
   * [Character Sheet V2 - Wounds and Healing](https://github.com/cragstone/Pendragon/wiki/Character-Sheet-%E2%80%90-Wounds-and-Healing)
 * [Character Winter Phase](https://github.com/cragstone/Pendragon/wiki/Character-Winter-Phase)
-  * Solo Scenarios (manual)
-  * Personal Events (manual)
+  * [Solo Scenarios (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Solo-Scenarios)
+  * [Personal Events (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Personal-Events)
   * Family Survival
   * Family Careers
   * Family Childbirth
