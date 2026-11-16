@@ -14,8 +14,6 @@ Only skills, traits, passions on the character sheet will be shown so if you wan
 
 Click on the up and down arrows to improve or reduce a score.  There are maximum and minimum values in line with the rules that limit what you can change (e.g. trying to improve a skill that is already 20 will do nothing, or trying to reduce a passion below 1 also does nothing).
 
-For traits only the main trait is shown, not the opposing trait. To increase the opposing trait simply click the down arrow for the main trait. E.g. to increase Lazy, select to reduce Energetic.
-
 If you have chosen the multiple point options then the grid will show you the new score and you can remove these points by clicking the opposite arrow (e.g. if you raised First Aid by 3 points, clicking the down arrow reduces the spend to 2 points).
 
 Click "Spend Points" in the pop up box when you have spent the relevant number of points. A history event will be added showing your training.
