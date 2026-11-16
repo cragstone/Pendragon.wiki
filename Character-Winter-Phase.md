@@ -10,34 +10,20 @@ There are many steps to a Winter Phase. You can do everything manually or some s
 
 The stages of the Winter Phase are:
 
-* Solo Scenarios (manual)
-
-* Personal Events (manual)
-
+* [Solo Scenarios (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Solo-Scenarios)
+* [Personal Events (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Personal-Events)
 * Family Survival
-
 * Family Careers
-
 * Family Childbirth
-
 * Family Random Events (semi-automated)
-
 * Experience Rolls
-
 * Economic Circumstances
-
 * Aging
-
 * Squire and Maiden Rolls
-
 * Horse Survival
-
 * Training
-
 * Passive Glory
-
 * Prestige Awards
-
 * Childbirth and Survival
 
 As each step is completed (if using the automated process) then a tick will appear next to the step name and clicking on the step will no longer do anything.
