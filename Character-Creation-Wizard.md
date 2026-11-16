@@ -54,5 +54,6 @@ The individual steps are set out below - click the links to see the details of e
 * [Starting Equipment](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Starting-Equipment)
 * [Luck Benefit](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Luck-Benefit)
 * [Create Family](https://github.com/cragstone/Pendragon/wiki/Character-Creation:-Create-Family)
+* [Add Family Careers](https://github.com/cragstone/Pendragon/wiki/Add-Family-Careers)
 
 <img width="908" height="619" alt="image" src="https://github.com/user-attachments/assets/f877d8f4-3523-4b7f-a22e-14cf75ba00e8" />
