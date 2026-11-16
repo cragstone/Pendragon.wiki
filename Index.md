@@ -55,9 +55,9 @@
   * [Family Careers](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Careers)
   * [Family Childbirth](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Childbirth)
   * [Family Random Events (semi-automated)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Random-Event)
-  * Experience Rolls
-  * Economic Circumstances
-  * Aging
+  * [Experience Rolls](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Experience-Rolls)
+  * [Economic Circumstances (semi-automated)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Economic-Circumstances)
+  * [Aging](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Aging)
   * Squire and Maiden Rolls
   * Horse Survival
   * Training
