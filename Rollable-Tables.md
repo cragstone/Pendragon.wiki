@@ -18,3 +18,4 @@ Pendragon uses a number of Rollable Tables during Character Creation.  The table
 * [Random names Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Random-Name-Rollable-Tables)
 * [Starting Religion Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Rollable-Table-(Starting-Religion))
 * [Family Career Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Family-Career-Rollable-Tables)
+* [Family Causes of Death Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Family-Cause-of-Death-Tables)
