@@ -35,7 +35,7 @@ Underneath the career you can set the level of the career that the family member
 
 Promotions and eligibilty will be automatically tested and calculated during the Character Creation and Winterphases
 
-See Career for more information on family Careers.
+See [Career](https://github.com/cragstone/Pendragon/wiki/Career) for more information on family Careers.
 
 <img width="551" height="331" alt="image" src="https://github.com/user-attachments/assets/6f894c38-e447-4865-8596-9cf831e74856" />
 
