@@ -12,10 +12,10 @@ The stages of the Winter Phase are:
 
 * [Solo Scenarios (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Solo-Scenarios)
 * [Personal Events (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Personal-Events)
-* Family Survival
-* Family Careers
-* Family Childbirth
-* Family Random Events (semi-automated)
+* [Family Survival](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Survival)
+* [Family Careers](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Careers)
+* [Family Childbirth](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Childbirth)
+* [Family Random Events (semi-automated)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Random-Event)
 * Experience Rolls
 * Economic Circumstances
 * Aging
