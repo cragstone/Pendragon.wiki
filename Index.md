@@ -74,6 +74,7 @@
   * [Random Names Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Random-Name-Rollable-Tables)
   * [Religion Rollable Table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table-(Starting-Religion))
   * [Family Career Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Family-Career-Rollable-Tables)
+* [Family Causes of Death Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Family-Cause-of-Death-Tables)
 * [Skill (Item)](https://github.com/cragstone/Pendragon/wiki/Skill)
 * [Squire (Item)](https://github.com/cragstone/Pendragon/wiki/Squire)
 * [Trait (Item)](https://github.com/cragstone/Pendragon/wiki/Trait)
