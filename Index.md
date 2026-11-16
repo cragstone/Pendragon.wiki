@@ -5,6 +5,7 @@
 * [Barony (Actor)](https://github.com/cragstone/Pendragon/wiki/Barony)
 * [Base Content Module](https://github.com/cragstone/Pendragon/wiki/Pendragon-6th-Edition-Base-Content-Module)
   * [Base Content Module Activation](https://github.com/cragstone/Pendragon/wiki/Activate-the-Pendragon-Base-Content-Module)
+* [Career (Item)](https://github.com/cragstone/Pendragon/wiki/Career)
 * [Chaosium Canvas Interface](https://github.com/cragstone/Pendragon/wiki/Chaosium-Canvas-Interface-(CCI))
   * [CCI: Drawing Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Drawing-Toggle)
   * [CCI: Light Toggle](https://github.com/cragstone/Pendragon/wiki/CCI:-Light-Toggle)
