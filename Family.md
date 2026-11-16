@@ -51,4 +51,4 @@ A space for the GM to add notes that the players won't see
 ### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
 
-<img width="554" height="478" alt="image" src="https://github.com/user-attachments/assets/8c7ac720-fe71-4fe5-b15c-111f20c7b8f0" />
+
