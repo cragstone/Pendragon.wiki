@@ -1,6 +1,6 @@
 The House tab is made up of five parts
 
-<img width="887" height="403" alt="image" src="https://github.com/user-attachments/assets/12d9c67e-a55c-4e2b-a325-cd415d889aae" />
+<img width="894" height="447" alt="image" src="https://github.com/user-attachments/assets/9531c9ef-5c41-4daf-94b9-d676633406d2" />
 
 ## Squires
 Click the "+" icon to add a new squire. The squire displays the following information:
@@ -18,15 +18,6 @@ Click the "+" icon to add a new squire. The squire displays the following inform
 **Glory** - the Squire's Glory
 
 **Icons** There is an "Eye" icon - click this to view the Squire sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the squire.
-
-
-## Family
-
-Family members are listed including their name (with "Deceased" added if they have died), Gender, type, Age and Glory.
-
-Click the "+" icon to add a new family member.
-
-**Icons** There is an "Eye" icon - click this to view the family member sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the family member.
 
 ## Retainers
 
@@ -53,6 +44,15 @@ This displays any Estates (Baronies or Manors) that you have added to the Charac
 **Defensive Value** - the DV of the estate.  A tooltip will show the name of each defensive ring and it's DV.
 
 **Icons** There is an "Eye" icon - click this to view the estate sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to remove the estate from the character sheet (it doesn't delete the underlying Estate).
+
+## Family
+
+[Family](https://github.com/cragstone/Pendragon/wiki/Family) members are listed including their name (with "Deceased" added if they have died), Gender, type, Age and Glory.
+
+Click the "+" icon to add a new family member.
+
+**Icons** There is an "Eye" icon - click this to view the family member sheet and make edits. If the Character sheet is unlocked you will also see a "Broom" icon - double click this to delete the family member.
+
 
 ### Help Icon
 At the top right of the tab you will see an orange "help" icon that will open this page from the Wiki.
