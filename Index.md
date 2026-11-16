@@ -51,8 +51,8 @@
 * [Character Winter Phase](https://github.com/cragstone/Pendragon/wiki/Character-Winter-Phase)
   * [Solo Scenarios (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Solo-Scenarios)
   * [Personal Events (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Personal-Events)
-  * Family Survival
-  * Family Careers
+  * [Family Survival](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Survival)
+  * [Family Careers](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Careers)
   * Family Childbirth
   * Family Random Events (semi-automated)
   * Experience Rolls
