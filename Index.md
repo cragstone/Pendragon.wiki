@@ -58,9 +58,9 @@
   * [Experience Rolls](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Experience-Rolls)
   * [Economic Circumstances (semi-automated)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Economic-Circumstances)
   * [Aging](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Aging)
-  * Squire and Maiden Rolls
-  * Horse Survival
-  * Training
+  * [Squire and Maiden Rolls](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Squire-and-Maiden-in-Waiting-Rolls)
+  * [Horse Survival](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Horse-Survival)
+  * [Training](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Training)
   * Passive Glory
   * Prestige Awards
   * Childbirth and Survival
