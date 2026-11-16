@@ -62,4 +62,5 @@ This is for non-martial children and follows the same structure as the other tab
 
 ### Promotions: "rt..table-2-6-family-promotion" 
 This tables determines the number of promotions for Aunts and Uncles.  The structure is different from the others above.  In the "name" field of the each result in the table enter the number of promotions at the start of the name as a digit - e.g. '1 Promotion'
+
 <img width="702" height="85" alt="image" src="https://github.com/user-attachments/assets/ec5c736e-ea3e-4f78-9692-3a6a164dba8d" />
