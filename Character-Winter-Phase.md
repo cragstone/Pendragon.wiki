@@ -22,9 +22,9 @@ The stages of the Winter Phase are:
 * [Squire and Maiden Rolls](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Squire-and-Maiden-in-Waiting-Rolls)
 * [Horse Survival](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Horse-Survival)
 * [Training](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Training)
-* Passive Glory
-* Prestige Awards
-* Childbirth and Survival
+* [Passive Glory](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Passive-Glory)
+* [Prestige Awards](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Prestige-Awards)
+* [Childbirth and Survival](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Childbirth-and-Survival)
 
 As each step is completed (if using the automated process) then a tick will appear next to the step name and clicking on the step will no longer do anything.
 
