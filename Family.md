@@ -1,5 +1,9 @@
 This is used to record very basic information about family members that a character wishes to record.  They may become fully fledged followers or characters at a later date.
 
+At the top of the screen you will see the Family Member name, and just to the right of it a pair of dice.  Clicking on the dice will roll a random name.  The name is rolled from the [Random Name table](https://github.com/cragstone/Pendragon/wiki/Random-Name-Rollable-Tables) from the character's [Culture](https://github.com/cragstone/Pendragon/wiki/Culture).  It is assumed that all the family members come from the same culture.  The roll will also use the gender of the family member, the type of person they are of failing that will make a random roll to determine whether to use the male or female named table.  
+
+You can always roll a name directly from one of the Random Name tables and edit is manually on this sheet.
+
 ## Attribute Tab
 The following information should be entered or is displayed
 
