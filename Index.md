@@ -53,8 +53,8 @@
   * [Personal Events (manual)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Personal-Events)
   * [Family Survival](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Survival)
   * [Family Careers](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Careers)
-  * Family Childbirth
-  * Family Random Events (semi-automated)
+  * [Family Childbirth](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Childbirth)
+  * [Family Random Events (semi-automated)](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Family-Random-Event)
   * Experience Rolls
   * Economic Circumstances
   * Aging
@@ -90,6 +90,7 @@
   * [Random Names Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Random-Name-Rollable-Tables)
   * [Religion Rollable Table](https://github.com/cragstone/Pendragon/wiki/Rollable-Table-(Starting-Religion))
   * [Family Career Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Family-Career-Rollable-Tables)
+  * [Random Family Event Rollable Table](https://github.com/cragstone/Pendragon/wiki/Random-Family-Event-Rollable-Table)
 * [Family Causes of Death Rollable Tables](https://github.com/cragstone/Pendragon/wiki/Family-Cause-of-Death-Tables)
 * [Skill (Item)](https://github.com/cragstone/Pendragon/wiki/Skill)
 * [Squire (Item)](https://github.com/cragstone/Pendragon/wiki/Squire)
