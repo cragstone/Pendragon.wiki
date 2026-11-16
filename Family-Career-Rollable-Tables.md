@@ -1,7 +1,15 @@
 There are a large number of Rollable Career tables required and they need specific PIDs so the game system knows which one to use.  The tables are all set up in the Pendragon Nobles Handbook module, or you can build your own.  The Sibling tables are used for Cousins and the Children Table for Grandchildren as well.
 
+The structure for the tables below (with the exception of the promotions table) follow the same pattern.
+
+For each result on a Pendragon table in the Nobles Handbool you will need two entries on a Foundry Rollable table with the same D20 range.  
+
+The first one is a text entry.   For the starting level enter the level number in square brackets after the rank 'name' (e.g. Seminarian [0]).  The name (e.g. Seminarian) is just a placeholder and is actually taken from the Career Document.  You can add additional information in the description if you wish as it will be shown in the chat message but it doesn't affect the careers entries added to the family member.
+
+The second entry (or entries) are the relevant career documents.  In most cases this is a single document but for Religions you may need up to four (for the different combination of religions and gender).  Add all four and the system will filter for the one which matches the religion and gender.
+
 ### Careers for Uncles: "rt..table-2-7-men-profession"
-This tbale is used to roll for Men's professions for Uncles.  For each result you will need two entries - one if the career document and the other is the starting level.  For the starting level enter the level number in square brackets after the rank 'name' (e.g. Seminarian [0]).  The name (e.g. Seminarian) is just a placeholder and is actually taken from the Career Document.  You can add additional information in the description if you wish as it will be shown in the chat message but it doesn't affect the careers entries added to the family member.
+This table is used to roll for Men's professions for Uncles.  
 A follow on table is also required to roll for Men's Professions (Path of Servive)
 
 <img width="703" height="129" alt="image" src="https://github.com/user-attachments/assets/d95c9b67-7c94-4bea-b98c-bcf393767bdf" />
