@@ -2,6 +2,11 @@ The Header Section of the character sheet is split in to several elements
 
 <img width="897" height="238" alt="image" src="https://github.com/user-attachments/assets/513db8bd-7949-4884-9649-721968bdf97c" />
 
+### Name
+At the top of the screen you will see the character;s name, and just to the left of it a pair of dice. Clicking on the dice will roll a random name. The name is rolled from the [Random Name table](https://github.com/cragstone/Pendragon/wiki/Random-Name-Rollable-Tables) from the character's [Culture](https://github.com/cragstone/Pendragon/wiki/Culture) or the default Random Name tables if there isn't a culture. The roll will also use the gender of the character if filled in or failing that will make a random roll to determine whether to use the male or female named table.
+
+You can always roll a name directly from one of the Random Name tables and edit is manually on this sheet.
+
 ### Characteristics 
 To see a detailed breakdown or adjust certain values you need to go to the Stats Tab.   You can click on the characteristic name (e.g. SIZ) to make a Characteristic Roll.   See Characteristic Roll for how more info on characteristic rolls.
 
