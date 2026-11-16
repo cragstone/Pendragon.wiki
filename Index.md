@@ -61,9 +61,9 @@
   * [Squire and Maiden Rolls](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Squire-and-Maiden-in-Waiting-Rolls)
   * [Horse Survival](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Horse-Survival)
   * [Training](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Training)
-  * Passive Glory
-  * Prestige Awards
-  * Childbirth and Survival
+  * [Passive Glory](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Passive-Glory)
+  * [Prestige Awards](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Prestige-Awards)
+  * [Childbirth and Survival](https://github.com/cragstone/Pendragon/wiki/Winter-Phase-%E2%80%90-Childbirth-and-Survival)
 * [Class (Item)](https://github.com/cragstone/Pendragon/wiki/Class)
 * [Culture (Item)](https://github.com/cragstone/Pendragon/wiki/Culture)
 * [Estate Improvements (Item)](https://github.com/cragstone/Pendragon/wiki/Estate-Improvements)
