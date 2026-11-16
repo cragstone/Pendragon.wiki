@@ -26,8 +26,17 @@ Characters classified as Youth have their stats automatically reduced and Chaste
 ### Random Names
 Default is checked - this will assign randomly rolled names  to family members, using the gender where possible to determine the rolls.  You will need to set up Male and Female Name tables.
 
-### Create Cousins
-When ticked an individual family member item will be created for each cousin, if unticked then they will all be lumped in to one item for the paternal family side and one for the maternal side.
+### Careers for Cousins and GrandchildrenCreate Cousins
+When ticked careers will be rolled for cousins and grandchildren who have a linked parent in the family sheet (this is needed to work out their order in that specific part of the family - to determine heir, spare or prayes).  A career can always be rolled by hand and added manually.
+
+### Family Decrepitude
+Tick this box if you want to have a family roll during Winter Phase for death from old age
+
+### Minimum Child Bearing Age
+Family members below this age are excluded from rolls to decide if they have a child.
+
+### MaximumChild Bearing Age
+Family members above this age are excluded from rolls to decide if they have a child.
 
 ## XP Check Options
 ### Automate XP
