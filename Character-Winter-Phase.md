@@ -41,3 +41,5 @@ The stages of the Winter Phase are:
 * Childbirth and Survival
 
 As each step is completed (if using the automated process) then a tick will appear next to the step name and clicking on the step will no longer do anything.
+
+<img width="563" height="703" alt="image" src="https://github.com/user-attachments/assets/55fb8c0a-f384-447e-b2d5-10856b6caa92" />
