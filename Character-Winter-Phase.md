@@ -1,0 +1,43 @@
+Activating the Winter Phase is controlled by the GM from the [GM Tools](https://github.com/cragstone/Pendragon/wiki/GM-Tools).
+
+Once Winter Phase is turned on there will be an extra tab visible on your Character Sheet.
+
+When the Winter Phase is turned off the GM will see a warning showing which Character's haven't completed the Winter Phase and which stages are outstanding.   They will be asked if they want to proceed.
+
+If they do then you will have the option to increase the Game Year by 1.  You may choose not to if not everyone has finished the Winter Phase.
+
+There are many steps to a Winter Phase. You can do everything manually or some stages have been automated for you. Given that a character can die (in Childbirth or due to aging) we appreciate you may want to makes the rolls yourself.
+
+The stages of the Winter Phase are:
+
+* Solo Scenarios (manual)
+
+* Personal Events (manual)
+
+* Family Survival
+
+* Family Careers
+
+* Family Childbirth
+
+* Family Random Events (semi-automated)
+
+* Experience Rolls
+
+* Economic Circumstances
+
+* Aging
+
+* Squire and Maiden Rolls
+
+* Horse Survival
+
+* Training
+
+* Passive Glory
+
+* Prestige Awards
+
+* Childbirth and Survival
+
+As each step is completed (if using the automated process) then a tick will appear next to the step name and clicking on the step will no longer do anything.
