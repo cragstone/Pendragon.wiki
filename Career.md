@@ -7,7 +7,7 @@ The following information should be entered or is displayed
 
 **Gender** - select whether this career is open to "Women only", "Men only" or either
 
-**Levels** - these are the ranks/levels in the career.  Click the "+" icon to add a new rank.  A dialog box will open up letting you enter details about the level - see Career Levels for more information
+**Levels** - these are the ranks/levels in the career.  Click the "+" icon to add a new rank.  A dialog box will open up letting you enter details about the level - see [Career Levels](https://github.com/cragstone/Pendragon/wiki/Career-Levels) for more information
 
 Once you have entered more than one level the GM can rearrange the levels by clicing on the up and down arrows.
 
