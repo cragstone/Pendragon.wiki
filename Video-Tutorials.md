@@ -1,0 +1,1 @@
+* [Character Creation - Automated - Random Method](https://youtu.be/QZFA1qPyMgA)
